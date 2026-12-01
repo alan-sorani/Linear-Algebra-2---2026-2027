@@ -1,0 +1,621 @@
+\documentclass[a4paper,10pt,twoside,openany]{article}
+
+\usepackage[lang=hebrew]{maths}
+\usepackage{hebrewdoc}
+\usepackage{stylish}
+\usepackage{lipsum}
+\let\bs\blacksquare
+
+\setlength{\parindent}{0pt}
+
+%%%%%%%%%%%%
+% Styling %
+%%%%%%%%%%%%
+
+\usepackage{enumitem}
+
+%%%%%%%%%%%%%
+% Counters  %
+%%%%%%%%%%%%%
+
+\setcounter{section}{1}     
+            
+%BIBLIOGRAPHY
+\usepackage[
+backend=biber,
+style=alphabetic,
+]{biblatex}
+\addbibresource{bibliography.bib} %Imports bibliography file
+
+%%%%%%%%%%
+% Title  %
+%%%%%%%%%%
+\title{
+אלגברה ב' - הוכחת סעיף מגיליון תרגילים 2
+}
+
+\begin{document}
+\maketitle
+
+\vspace{-15pt}
+
+הופיע בגיליון התרגיל הבא.
+
+\begin{exercise}
+יהי
+$V$
+מרחב וקטורי סוף־מימדי מעל שדה
+$\FF$.
+עבור
+$W \leq V'$
+נגדיר את
+\emph{התת־מרחב המתאפס}
+על ידי
+$W$
+בתור
+\[\text{.} W_0 \coloneqq \set{v \in V}{\forall \phi \in W: \phi\prs{v} = 0}\]
+
+נראה בתרגיל זה התאמה בין משוואות הכוללות פונקציונלים לינאריים על
+$V$
+לבין תת־מרחבים וקטוריים של
+$V$.
+
+\begin{enumerate}
+\item \label{item:dim}
+הראו כי לכל
+$W \leq V'$
+מתקיים
+\begin{align*}
+\text{.} \dim \prs{W_0} = \dim\prs{V} - \dim\prs{W}
+\end{align*}
+
+\textbf{רמז:}
+מיצאו העתקה לינארית
+$T \colon V \to \FF^{\dim\prs{W}}$
+שהיא על ושהגרעין שלה הוא
+$W_0$.
+
+\item הוכיחו כי לכל
+$U \leq V$
+מתקיים
+$\prs{U^0}_0 = U$.
+
+\textbf{הערה:}
+זה נכון גם אם
+$V$
+אינסוף מימדי. זה תרגיל קשה יותר אבל אתן יכולות לפתור אותו תוך כדי שימוש בכך שלכל מרחב וקטורי קיים בסיס (לאו דווקא סופי) כך שכל וקטור הוא צירוף לינארי של (מספר סופי של) איברי הבסיס. אם ההוכחה שלכן במימד סופי לא מסתמכת על שוויון מימדים, היא אמורה להתאים גם למקרה זה עם שינוי קל.
+
+\item הוכיחו כי לכל
+$W \leq V'$
+מתקיים
+$\prs{W_0}^0 = W$.
+
+\textbf{הערה:}
+זה לא נכון כאשר
+$V$
+אינסוף־מימדי. נסו למצוא דוגמה נגדית.
+\end{enumerate}
+\end{exercise}
+
+מסמך זה מתאר פתרון מפורט של סעיף
+\ref{item:dim}
+כולל מוטיבציה עבור הגעה לפתרון.
+
+\begin{description}
+\item[הגדרת $T$.]
+לפי הרמז, נרצה להגדיר העתקה
+$T \colon V \to \FF^{\dim\prs{W}}$.
+ניזכר כי
+$W \leq V'$
+ולכן
+$W$
+הוא מרחב פונקציונלים לינאריים על
+$V$,
+שכל אחד מהם הוא העתקה
+$V \to \FF$.
+אם ניקח בסיס של
+$W$,
+שנסמנו
+$\prs{\phi_1 \ldots, \phi_k}$,
+נקבל לכן העתקה לינארית
+\begin{align*}
+T \colon V &\to \FF^k \\
+\text{.} \hphantom{lalal} v &\mapsto \pmat{\phi_1\prs{v} \\ \vdots \\ \phi_k\prs{v}}
+\end{align*}
+
+\item[הגרעין של $T$.]
+נראה כי אכן
+$\ker\prs{T} = W_0$
+בעזרת הכלה דו כיוונית.
+
+יהי
+$v \in W_0$.
+לפי הגדרת
+$W_0$
+מתקיים
+$\phi\prs{v} = 0$
+לכל
+$\phi \in W$,
+ובפרט
+$\phi_i\prs{v} = 0$
+לכל
+$i \in [k]$.
+לכן
+\[\text{,} T\prs{v} = \pmat{\phi_1\prs{v} \\ \vdots \\ \phi_k\prs{v}} = \vec{0}\]
+כלומר
+$v \in \ker\prs{T}$.
+
+מצד שני, נניח כי
+$v \in \ker\prs{T}$.
+אז
+\begin{align*}
+\vec{0} = T\prs{v} = \pmat{\phi_1\prs{v} \\ \vdots \\ \phi_k\prs{v}}
+\end{align*}
+ולכן
+$\phi_i\prs{v} = 0$
+לכל
+$i \in [k]$.
+כדי להראות כי
+$v \in W_0$
+יש להראות כי
+$\phi\prs{v} = 0$
+לכל
+$\phi \in W$.
+יהי
+$\phi \in W$
+ויהיו
+$\alpha_i \in \FF$
+עבורם
+$\phi = \sum_{i \in [k]} \alpha_i \phi_i$.
+אז
+\begin{align*}
+\phi\prs{v} = \sum_{i \in [k]} \alpha_i \phi_i\prs{v} = \sum_{i \in [k]} \alpha_i \cdot 0 = 0
+\end{align*}
+ולכן
+$v \in W_0$,
+כנדרש.
+\item[הוכחה כי
+$T$
+על.]
+כדי להוכיח כי
+$T$
+על, נרצה להראות שלכל
+$u \in \FF^k$
+קיים
+$v \in V$
+עבורו
+\begin{align*}
+\text{.} u &= \pmat{\phi_1\prs{v} \\ \vdots \\ \phi_k\prs{v}}
+\end{align*}
+נוכל לגשת לכך במספר דרכים שונות.
+\begin{description}
+\item[דרך 1 - מערכות משוואות:]
+נסתכל על התמונה של
+$T$
+ונחשוב בעזרת דוגמאות מה היה קורה אם היא לא הייתה כל
+$\FF^k$.
+למשל, אם
+$k = 3$
+והתמונה היא
+\[\set{\pmat{x \\ y \\ x+y}}{x,y \in \FF}\]
+נקבל כי
+$\phi_3 = \phi_1 + \phi_2$.
+אם היא
+\[\set{\pmat{x + y \\ x+2y \\ x + 3y}}{x,y \in \FF}\]
+נכתוב באותו אופן את אחד המקדמים כקומבינציה לינארית של השניים האחרים, ונקבל תלות בין
+$\phi_1, \phi_2, \phi_3$.
+במקרה זה
+$2\prs{x+2y} - \prs{x+y} = x+3y$
+ונקבל כי
+$\phi_3 = 2 \phi_2 - \phi_1$.
+
+במקרה הכללי, נניח כי
+$T$
+אינה על,
+ניקח בסיס של
+$\im\prs{T}$
+שנסמנו
+$\prs{u_1, \ldots, u_m}$
+עבור
+$m < k$,
+ונמצא מקדמים
+$c_i \in \FF$
+שאינם כולם אפס כך שיתקיים
+$\sum_{i \in [k]} c_i \phi_i = 0$.
+זה יסתור את ההנחה כי
+$\prs{\phi_1, \ldots, \phi_k}$
+בלתי־תלויה לינארית, ולכן נקבל כי
+$T$
+אכן על.
+
+תהי
+\[A \coloneqq \pmat{\vert & & \vert \\ u_1 & \cdots & u_m \\ \vert & & \vert}\]
+מטריצה שעמודותיה
+$u_1, \ldots, u_m$,
+ויהי
+$v \in V$.
+קיימים מקדמים
+$\alpha_i \in \FF$
+עבורם
+\[\text{.} T\prs{v} = \sum_{i \in [m]} \alpha_i u_i = A \pmat{\alpha_1 \\ \vdots \\ \alpha_m}\]
+נסמן ב־%
+$R_i$
+את השורה ה־%
+$i$
+של
+$A$
+ונקבל כי
+\begin{align*}
+\phi_i\prs{v} = R_i \pmat{\alpha_1 \\ \vdots \\ \alpha_m}
+\end{align*}
+לכל
+$i \in [k]$.
+אבל שורות
+$A$
+תלויות לינארית כי יש
+$k$
+שורות אך
+$m < k$
+עמודות, ולכן קיימים
+$c_i \in \FF$
+לא כולם אפס
+עבורם
+\[\text{,} \sum_{i \in \brs{k}} c_i R_i = 0\]
+ואז
+\[\text{.} \sum_{i \in [k]} c_i \phi_i\prs{v} = \sum_{i \in [k]} c_i R_i \pmat{\alpha_1 \\ \vdots \\ \alpha_m} = \prs{\sum_{i \in [k]} c_i R_i} \pmat{\alpha_1 \\ \vdots \\ \alpha_m} = 0\]
+לקחנו
+$v \in V$
+כללי, והמקדמים
+$c_i$
+אינם תלויים בבחירתו, ולכן נקבל כי
+\[\text{,} \sum_{i \in [k]} c_i \phi_i = 0\]
+בסתירה לאי־תלות של $\phi_1, \ldots, \phi_k$.
+
+
+\item[דרך 2 - ההעתקה הדואלית:]
+נרצה להראות כי
+$\dim\im\prs{T} = k$.
+ניזכר כי הגיליון עסק בהעתקה הדואלית וכי עבור בסיסים
+$\mcal{B}, \mcal{C}$
+של
+$V, \FF^k$
+מתקיים
+\begin{align*}
+\text{.} \brs{T}_{\mcal{B}, \mcal{C}} = \brs{T'}_{\mcal{C}', \mcal{B}'}^t
+\end{align*}
+לכן למטריצות אלו אותה הדרגה, וכיוון שדרגת כל מטריצה היא מימד התמונה של ההעתקה המתאימה, נקבל כי
+$\dim\prs{\im\prs{T}} = \dim\prs{\im\prs{T'}}$.
+לכן די להראות כי
+$\dim\prs{\im\prs{T'}} = k$.
+
+מתקיים
+\begin{align*}
+T' \colon \prs{\FF^k}' &\to V' \\
+\psi &\mapsto \psi \circ T
+\end{align*}
+וכיוון שהמקור של העתקה זאת הוא ממימד
+$k$,
+התמונה היא ממימד
+$k$
+אם ורק אם
+$T'$
+חד־חד ערכית, שכן לפי משפט המימדים
+\begin{align*}
+\text{.} k = \dim\prs{\prs{\FF^k}'} = \dim\prs{\im\prs{T'}} + \dim\prs{\ker\prs{T'}}
+\end{align*}
+
+נראה כי
+$T'$
+חד־חד ערכית ונקבל מהכתוב לעיל כי
+$T$
+על כנדרש.
+יהי
+$\psi \in \ker\prs{T'}$.
+אז
+\[\text{.} T'\prs{\psi} = \psi \circ T = 0\]
+לכן
+$\prs{\psi \circ T}\prs{v} = 0$
+לכל
+$v \in V$,
+כלומר
+\begin{align*}
+\psi\pmat{\phi_1\prs{v} \\ \vdots \\ \phi_k\prs{v}} = 0
+\end{align*}
+לכל
+$v \in V$.
+יהי
+$\mcal{E} \coloneqq \prs{e_1, \ldots, e_k}$
+הבסיס הסטנדרטי של
+$\FF^k$,
+יהי
+$\mcal{E}' \coloneqq \prs{\psi_1, \ldots, \psi_k}$
+הבסיס הדואלי שלו ויהיו
+$\alpha_i \in \FF$
+עבורם
+$\psi = \sum_{i \in [k]} \alpha_i \psi_i$.
+אז לכל
+$v \in V$
+מתקיים
+\begin{align*}
+0 &= \psi\pmat{\phi_1\prs{v} \\ \vdots \\ \phi_k\prs{v}}
+\\&=
+\prs{\sum_{i \in [k]} \alpha_i \psi_i} \pmat{\phi_1\prs{v} \\ \vdots \\ \phi_k\prs{v}}
+\\&=
+\sum_{i \in [k]} \alpha_i \phi_i\prs{v}
+\\&=
+\prs{\sum_{i \in [k]} \alpha_i \phi_i} \prs{v}
+\end{align*}
+כלומר
+\[\text{.} \sum_{i \in [k]} \alpha_i \phi_i = 0\]
+כיוון ש־%
+$\prs{\phi_1, \ldots, \phi_k}$
+בלתי־תלויה לינארית נקבל כי
+$\alpha_i = 0$
+לכל
+$i \in [k]$,
+כלומר
+$\psi = 0$.
+לקחנו
+$\psi \in \ker\prs{T'}$
+כללי, ולכן
+$\ker\prs{T'} = 0$
+כנדרש.
+
+\begin{remark}
+היו פתרונות בהם נכתב שכדי להוכיח את הנדרש נראה כי
+$\phi_1\prs{v}, \ldots, \phi_k\prs{v}$
+בלתי תלויים לינארית. אלו כולם מספרים ב־%
+$\FF$
+ולכן בהכרח תלויים לינארית כאשר
+$k > 1$,
+ותלות לינארית שלהם אינה מראה שההעתקה היא על. דרך אחת לפרמל את הרעיון בפתרונות אלו היא זאת שכתבנו עכשיו. דרך שנייה היא להסתכל על תמונת איברי בסיס של
+$V$
+כפי שכתוב בהמשך.
+\end{remark}
+
+\item[דרך 3 - מטריצות מייצגות:]
+נוכל להיעזר במטריצות מייצגות. נכתוב מטריצה מייצגת של
+$T$
+ונרצה להראות שדרגתה היא
+$k$,
+כיוון שזאת שווה למימד
+$\im\prs{T}$.
+
+יהי
+$\mcal{B} \coloneqq \prs{v_1, \ldots, v_n}$
+בסיס של
+$V$
+ויהי
+$\mcal{E} \coloneqq \prs{e_1, \ldots, e_k}$
+הבסיס הסטנדרטי של
+$\FF^k$.
+אז
+\begin{align*}
+\forall i \in [k], \forall j \in [n]: \prs{\brs{T}_{\mcal{B}, \mcal{E}}}_{i,j} = \phi_i\prs{v_j}
+\end{align*}
+לפי הגדרת מטריצה מייצגת. נסמן
+$A \coloneqq \brs{T}_{\mcal{B}, \mcal{E}}$.
+
+נשים לב כי עבור
+$v \in V$
+מתקיים
+\begin{align*}
+\text{.} T\prs{v} = \brs{T\prs{v}}_{\mcal{E}} = \brs{T}_{\mcal{B}, \mcal{E}} \brs{v}_\mcal{B} = A \brs{v}_\mcal{B}
+\end{align*}
+
+נשים לב כי בשורה ה־%
+$i$
+של
+$A$
+מופיעים ערכים המתקבלים מהצבה ב־%
+$\phi_i$,
+וניזכר כי אם
+$\mcal{B}' = \prs{\psi_1, \ldots, \psi_n}$
+אז
+$\psi_i\prs{v_j} = \delta_{i,j}$.
+אז
+$\phi_i = \sum_{j \in [n]} \phi_i\prs{v_j} \psi_j$
+ולכן השורה ה־%
+$i$
+של
+$A$
+היא
+$\brs{\phi_i}_{\mcal{B}'}^t$.
+כיוון ש־%
+$\prs{\phi_1, \ldots, \phi_k}$
+בלתי־תלויה לינארית, נקבל כי מימד מרחב השורות של
+$A$
+הוא
+$k$.
+זה לכן גם מימד מרחב העמודות, ששווה
+$\dim\prs{\im\prs{T}}$.
+
+\item[דרך 4 - בסיסים דואליים:]
+נכתוב שוב את מה שצריך להוכיח. לכל
+$u = \pmat{u_1 \\ \vdots \\ u_k} \in \FF^k$
+נרצה להראות שיש
+$v \in V$
+עבורו
+\begin{align*}
+\text{.} u = \pmat{\phi_1\prs{v} \\ \vdots \\ \phi_k\prs{v}}
+\end{align*}
+ראינו כי לכל פונקציונל לינארי
+$\phi_i$
+קיים בסיס
+$\mcal{B} = \pmat{v_1, \ldots, v_n}$
+עבורו
+$\phi_i\prs{v_j} = \delta_{i,j}$,
+אך אם היה בסיס אחד כזה שמתאים לכל הפונקציונלים
+$\phi_i$
+היינו מקבלות כי לוקטור
+$u$
+קיים המקור
+\begin{align*}
+\text{,} u_1 v_1 + \ldots u_k v_k
+\end{align*}
+ואז כי
+$T$
+על, כנדרש.
+נראה שקיים בסיס כזה
+$\mcal{B}$
+ובכך נסיים את ההוכחה.
+
+נוכיח באופן כללי יותר, שכל בסיס של מרחב דואלי הוא בסיס דואלי. אז אם נשלים את
+$\prs{\phi_1, \ldots, \phi_k}$
+לבסיס
+$\prs{\phi_1, \ldots, \phi_n}$
+של
+$V'$
+נקבל כי הוא בסיס דואלי של איזה בסיס
+$\prs{v_1, \ldots, v_n}$
+של
+$V$,
+ואז כל
+$u \in \FF^k$
+הוא בתמונה של
+$T$
+ככתוב למעלה.
+
+יהי
+$U$
+מרחב וקטורי סוף־מימדי מעל
+$\FF$,
+יהי
+$\mcal{C} = \prs{\psi_1, \ldots, \psi_m}$
+בסיס של
+$U'$
+ותהי
+\begin{align*}
+S \colon U &\to \FF^m \\
+\text{.} \hphantom{lalal} v &\mapsto \pmat{\psi_1\prs{v} \\ \vdots \\ \psi_m\prs{v}} 
+\end{align*}
+
+אם
+$v \in \ker\prs{S}$
+אז
+$\psi_i\prs{v} = 0$
+לכל
+$i \in [m]$
+אך כיוון ש־%
+$\mcal{C}$
+בסיס של
+$U'$
+נובע כי
+$\psi\prs{v} = 0$
+לכל
+$\psi \in U'$,
+מה שראינו שלא יתכן אלא אם $v = 0$ (ראינו שלכל תת־מרחב וקטורי ווקטור שונה מאפס יש פונקציונל המתאפס על התת־מרחב אך לא על הוקטור. ניתן כאן להסתכל על $v$ ועל התת־מרחב $\set{0}$).
+לכן
+$\ker\prs{S} = \set{0}$
+ולכן
+$S$
+איזומורפיזם.
+
+נסמן
+$v_i \coloneqq S^{-1}\prs{e_i}$
+וגם
+$\mcal{B} \coloneqq \prs{v_1, \ldots, v_m}$
+שהינו בסיס של $U$ כתמונת בסיס תחת איזומורפיזם.
+אז
+$\psi_i\prs{v_j} = \delta_{i,j}$
+לכל
+$i,j \in [m]$
+ולכן
+$\mcal{C} = \mcal{B}'$,
+כנדרש.
+
+\item[דרך 5: המרחב הדואלי הכפול:]
+נרצה להשתמש בתרגיל קודם בו הראנו כי אם העתקה לינארית
+$S$
+היא חד־חד ערכית אז
+$S'$
+היא על. הבעיה כאן היא ש־%
+$T$
+היא לא בהכרח העתקה דואלית של העתקה לינארית, כיוון ש־%
+$V$
+אינו בהכרח מרחב של פונקציונלים לינאריים.
+
+יהיו
+$\mcal{B} = \prs{v_1, \ldots, v_n}$
+בסיס של
+$V$
+ו־%
+$\mcal{E} = \prs{e_1, \ldots, e_k}$
+בסיס של
+$\FF^k$,
+וניזכר כי
+\[\text{.} \brs{T'}_{\mcal{E}', \mcal{B}'} = \brs{T}_{\mcal{B}, \mcal{E}}^t\]
+אז
+\begin{align*}
+\text{.} \brs{T''}_{\mcal{B}'', \mcal{E}''} = \brs{T}_{\mcal{B}, \mcal{E}}
+\end{align*}
+לכן וכיוון שהעתקה היא על אם ורק אם כל מטריצה מייצגת שלה היא מדרגה השווה למספר השורות שלה,
+די להראות כי
+$T''$
+היא על. לפי התרגיל הקודם זה ינבע אם נראה כי
+$T'$
+היא חד־חד ערכית.
+
+ניתן להראות זאת באותו אופן כמו שהראנו בדרך הקודמת כי
+$S$
+חד־חד ערכית, אך נוכל לשים לב לדרך אחרת בה נוכל להראות את הנדרש בסעיף, על ידי הסתכלות על
+$\mcal{B}''$
+ובלי להיעזר ב־%
+$T$
+כלל.
+
+נסמן
+$\mcal{B}'' = \prs{\gamma_1, \ldots, \gamma_n}$
+ולפי הגדרת הבסיס הדואלי מתקיים
+$\gamma_i\prs{\psi_j} = \delta_{i,j}$.
+אבל אם נסמן
+$\mcal{B}' = \prs{\psi_1, \ldots, \psi_n}$
+אז
+$\psi_j\prs{v_i} = \delta_{i,j}$,
+ולכן
+\[\gamma_i\prs{\psi} = \ev_{v_i}\prs{\psi} \coloneqq \psi\prs{v_i}\]
+לכל
+$i \in [n]$.
+
+לכן ההעתקה
+\begin{align*}
+\ev_{\prs{\cdot}} \colon V &\to V'' \\
+v &\mapsto \ev_v
+\end{align*}
+שולחת בסיס לבסיס ולכן מהווה איזומורפיזם.
+בנוסף,
+$v \in W_0$
+אם ורק אם
+$\psi\prs{v} = 0$
+לכל
+$\psi \in W$,
+אם ורק אם
+$\ev_v\prs{\psi} = 0$
+לכל
+$\psi \in W$,
+אם ורק אם
+$\ev_v \in W^0$.
+לכן
+$\ev\prs{W_0} = W^0$,
+וכיוון ש־%
+$\ev$
+איזומורפיזם נקבל כי
+$\dim \prs{W_0} = \dim \prs{W^0}$.
+ראינו בהרצאה כי
+$\dim\prs{W^0} = \dim\prs{V} - \dim\prs{W}$
+ולכן נקבל את הנדרש.
+\end{description}
+
+\item[סיום הפתרון בעזרת $T$.]
+כיוון ש־%
+$T$
+על מתקיים
+\[\text{.} \dim\prs{\im\prs{T}} = \dim\prs{\FF^k} = k\]
+לכן מתקיים לפי משפט הימדים כי
+\[\dim\prs{V} = \dim\prs{\im\prs{T}} + \dim\prs{\ker\prs{T}} = k + \dim\prs{W_0}\]
+ולכן
+\[ \text{,} \dim\prs{W_0} = \dim\prs{V} - k = \dim\prs{V} - \dim\prs{W}\]
+כנדרש.
+\end{description}
+
+\end{document}

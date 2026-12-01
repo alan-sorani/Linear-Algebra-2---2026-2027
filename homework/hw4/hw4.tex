@@ -1,0 +1,199 @@
+\documentclass[a4paper,10pt,twoside,openany]{article}
+
+\usepackage[lang=hebrew]{maths}
+\usepackage{hebrewdoc}
+\usepackage{stylish}
+\usepackage{lipsum}
+\let\bs\blacksquare
+
+\setlength{\parindent}{0pt}
+
+%%%%%%%%%%%%
+% Styling %
+%%%%%%%%%%%%
+
+\usepackage{enumitem}
+
+%%%%%%%%%%%%%
+% Counters  %
+%%%%%%%%%%%%%
+
+\setcounter{section}{1}     
+            
+%BIBLIOGRAPHY
+\usepackage[
+backend=biber,
+style=alphabetic,
+]{biblatex}
+\addbibresource{bibliography.bib} %Imports bibliography file
+
+%%%%%%%%%%
+% Title  %
+%%%%%%%%%%
+\title{
+אלגברה ב' - גיליון תרגילי בית 4 \\
+ניצבות, תהליך גרם-שמידט ומשפט ריס
+\\
+\vspace{1cm}
+\large{תאריך הגשה: 4.12.2026}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\vspace{-15pt}
+
+\begin{exercise}
+יהי
+$V = \mbb{R}_2\brs{x}$
+ותהיינה
+\begin{align*}
+\trs{f,g}_1 &= \int_0^1 f\prs{x} g\prs{x} \diff x \\
+\trs{f,g}_2 &= f\prs{-1} g\prs{-1} + f\prs{0} g\prs{0} + f\prs{1} g\prs{1}
+\end{align*}
+שתי מכפלות פנימיות על
+$V$.
+יהי
+\[\text{.} W = \set{f \in V}{f\prs{x} = f\prs{-x}} \leq V\]
+\begin{enumerate}
+\item 
+מיצאו בסיס
+$B = \prs{w_1, \ldots, w_m}$
+של
+$W$
+והשלימו אותו לבסיס
+$C$
+של
+$V$.
+בצעו את תהליך גרם־שמידט על
+$C$
+לפי כל אחת מהמכפלות הפנימיות כדי לקבל בסיסים אורתונורמליים לפיהן.
+
+\item
+היעזרו בבסיסים שמצאתן בסעיף הקודם כדי למצוא
+את
+\[W^\perp \coloneqq \set{v \in V}{\forall w \in W: \trs{v,w} = 0}\]
+לפי כל אחת מהמכפלות הפנימיות.
+
+\item
+מיצאו את ההטלה
+$P_W$
+על
+$W$
+במקביל ל־%
+$W^\perp$
+לפי כל אחת מהמכפלות הפנימיות.
+הטלה זאת נקראת
+\emph{ההטלה האורתוגונלית על
+$W$}
+(לפי המכפלה הפנימית המתאימה) ונראה בהמשך כי
+$P_W\prs{v}$
+הוא הוקטור הקרוב ביותר ל־%
+$v$
+ב־%
+$W$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי.
+
+\begin{enumerate}
+\item יהי
+$\phi \in V^*$
+ויהי
+$w \in V$
+עבורו
+$\phi\prs{v} = \trs{v, w}$
+לכל
+$v \in V$.
+הוכיחו כי
+\[\text{.} \ker\prs{\phi} = \Span\prs{w}^\perp\]
+
+\item יהי
+$\phi \in V^* \setminus \set{0}$
+ויהי
+$w \in V$
+עבורו
+$\phi\prs{v} = \trs{v,w}$
+לכל
+$v \in V$.
+נגדיר
+\begin{align*}
+\text{.} H_{\phi} \coloneqq \set{v \in V}{\phi\prs{v} = 1}
+\end{align*}
+הוכיחו כי
+\begin{align*}
+H_\phi = \frac{w}{\norm{w}^2} + \Span\prs{w}^\perp
+\end{align*}
+כאשר עבור
+$v \in V, U \leq V$
+מסומן
+\begin{align*}
+\text{.} v + U \coloneqq \set{v + u}{u \in U}
+\end{align*}
+
+\item
+הסיקו כי
+$\frac{w}{\norm{w}^2}$
+הוא הוקטור מהנורמה המינימלית ב־%
+$H_\phi$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+יהי
+$V = \RR_2\brs{x}$
+עם המכפלה הפנימית
+\begin{align*}
+\text{.} \trs{p,q} = \int_{-1}^1 p\prs{x} q\prs{x} \diff x
+\end{align*}
+מיצאו את הפולינום
+$r \in V$
+מהנורמה המינימלית עבורו
+$r\prs{1} = 1$.
+\end{exercise}
+
+\textbf{יש תרגיל נוסף בעמוד הבא.}
+
+\newpage
+
+\begin{exercise}
+נראה בתרגיל זה כי עבור
+$V$
+מרחב וקטורי אינסוף־מימדי יתכן כי
+$W^\perp = \set{0}$
+עבור תת־מרחב
+$W \leq V$
+שאינו כל
+$V$.
+
+יהי
+$V = \mathcal{C}_{\RR}\prs{\brs{-1,1}}$
+מרחב הפונקציות הרציפות
+$f \colon \brs{-1,1} \to \RR$
+עם המכפלה הפנימית
+\begin{align*}
+\trs{f,g} = \int_{-1}^1 f\prs{x} g\prs{x} \diff x
+\end{align*}
+ויהי
+\begin{align*}
+\text{.} W = \ker\prs{\ev_0} = \set{f \in V}{f\prs{0} = 0}
+\end{align*}
+
+הוכיחו כי
+$W^\perp = \set{0}$.
+
+\textbf{רמז:}
+עבור
+$g \in W^\perp$
+הוכיחו בדרך השלילה כי
+$g\prs{x} = 0$
+לכל
+$x \in \brs{-1,1} \setminus \set{0}$.
+\end{exercise}
+
+\end{document}

@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.3.29)  24 NOV 2026 16:38
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.3.29)  1 DEC 2026 10:58
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2061,13 +2061,31 @@ n/10 . אז, $\OML/cmm/m/it/10 W[]$ \TU/Calibri(0)/m/n/10 מרחב המטריצ�
 ריות. []
  []
 
-[36] [37] [38] [39] [40
+[36] [37] [38] [39]
+פרק 5.
 
-] [41
+Overfull \hbox (15.28702pt too wide) in paragraph at lines 4112--4120
+[][][]\TU/Calibri(0)/m/it/10 יהיו $[] \OML/cmm/m/it/10 ; []$ \TU/Calibri(0)/m/i
+t/10 מרחבי מכפלה פנימית סוף מימדיים עם בסיסים אורתונורמליים $\OML/cmm/m/it/10 B
+; C$ \TU/Calibri(0)/m/it/10 בהתאמה,[]
+ []
+
+[40
+
+] [41] [42] [43]
+Overfull \hbox (2.30356pt too wide) in paragraph at lines 4649--4655
+[][]\TU/Calibri(0)/m/n/10 מצד שני, נניח כי $\OML/cmm/m/it/10 T$ \TU/Calibri(0)/
+m/n/10 נורמלי, ונרצה למצוא $\OML/cmm/m/it/10 A; B$ \TU/Calibri(0)/m/n/10 כנ"ל. 
+ניזכר בפירוק של מטריצה כסכום של מטריצה סימטרית ואנטי־סימטרית,[]
+ []
+
+[44] [45] [46
+
+] [47
 
 ]
 
-LaTeX Warning: Empty bibliography on input line 4016.
+LaTeX Warning: Empty bibliography on input line 4706.
 
 \tf@thm=\write8
 \openout8 = `algebra_2_recitations.thm'.
@@ -2082,18 +2100,18 @@ L3 programming layer <2026-01-19>
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `algebra_2_recitations.out' has not changed.
-(rerunfilecheck)             Checksum: 7995A90B5591792F64F2038911E55282;4699.
+(rerunfilecheck)             Checksum: F14FFC5B31038D126A9C30BF2AF5B37E;5156.
 Package logreq Info: Writing requests to 'algebra_2_recitations.run.xml'.
 \openout1 = `algebra_2_recitations.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 44085 strings out of 402983
- 929891 string characters out of 5448068
- 1989453 words of memory out of 5000000
- 72104 multiletter control sequences out of 15000+600000
+ 44086 strings out of 402983
+ 929902 string characters out of 5448068
+ 1989938 words of memory out of 5000000
+ 72105 multiletter control sequences out of 15000+600000
  637444 words of font info for 120 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  117i,20n,121p,1233b,3798s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on algebra_2_recitations.pdf (43 pages).
+Output written on algebra_2_recitations.pdf (49 pages).
