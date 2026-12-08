@@ -1,0 +1,197 @@
+\documentclass[a4paper,10pt,twoside,openany]{article}
+
+\usepackage[lang=hebrew]{maths}
+\usepackage{hebrewdoc}
+\usepackage{stylish}
+\usepackage{lipsum}
+\let\bs\blacksquare
+
+\setlength{\parindent}{0pt}
+
+%%%%%%%%%%%%
+% Styling %
+%%%%%%%%%%%%
+
+\usepackage{enumitem}
+
+%%%%%%%%%%%%%
+% Counters  %
+%%%%%%%%%%%%%
+
+\setcounter{section}{1}     
+            
+%BIBLIOGRAPHY
+\usepackage[
+backend=biber,
+style=alphabetic,
+]{biblatex}
+\addbibresource{bibliography.bib} %Imports bibliography file
+
+%%%%%%%%%%
+% Title  %
+%%%%%%%%%%
+\title{
+אלגברה ב' - גיליון תרגילי בית 6 \\
+פירוק ספקטרלי
+\\
+\vspace{1cm}
+\large{תאריך הגשה: 23.12.2026}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\vspace{-15pt}
+
+\begin{exercise}
+יהי
+$V = \Mat_2\prs{\RR}$
+עם המכפלה הפנימית הסטנדרטית
+$\trs{A,B} = \tr\prs{B^t A}$,
+ויהי
+\begin{align*}
+\Phi \colon V &\to V \\
+\text{.} \hphantom{lala} A &\mapsto A^t
+\end{align*}
+
+מיצאו בסיס אורתונורמלי
+$\mcal{B}$
+של
+$V$
+עבורו
+$\brs{\Phi}_{\mcal{B}}$
+אלכסונית.
+\end{exercise}
+
+לאורך שאר הגיליון, יהי
+$V \neq \set{0}$
+מרחב מכפלה פנימית סוף־מימדי מעל
+$\CC$,
+ויהי
+$T \in \End_\CC\prs{V}$.
+
+\begin{exercise}
+\begin{enumerate}
+\item יהי
+$z \in \CC \setminus \set{0}$.
+הוכיחו כי
+$\abs{\frac{z}{\sqrt{\bar{z} z}}} = 1$.
+
+\item נניח כי
+$T$
+נורמלי והפיך. הוכיחו כי
+\begin{align*}
+T \prs{\sqrt{T^* T}}^{-1}
+\end{align*}
+מוגדר־היטב ואוניטרי.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+\begin{enumerate}
+\item 
+יהי
+$z \in \CC$.
+הוכיחו כי קיימים
+$r \geq 0$
+ו־%
+$u \in \CC$
+עבורו
+$\abs{u} = 1$
+כך שמתקיים
+$z = ur$.
+
+\item 
+נניח כי
+$T$
+נורמלי. הוכיחו כי קיימים אופרטורים
+$U,R \in \End_\CC\prs{V}$
+כך ש־%
+$U$
+אוניטרי ו־%
+$R$
+הרמיטי עם ערכים עצמיים אי־שליליים וכך שמתקיים
+$T = UR$.
+
+זאת גירסה של
+\emph{פירוק פולארי}
+ונראה בהמשך הקורס גרסה חזקה יותר של פירוק זה.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+\begin{enumerate}
+\item יהיו
+$x_1, \ldots, x_n \in \CC$
+שונים בזוגות.
+לכל
+$j \in [n]$,
+מיצאו פולינום
+$p_j \in \CC_{n-1}\brs{x}$
+עבורו
+\begin{align*}
+\text{.} p_j\prs{x_i} = \delta_{i,j}
+\end{align*}
+
+\item יהיו
+$y_1, \ldots, y_n \in \CC$.
+היעזרו בפולינומים
+$p_j$
+כדי למצוא פולינום
+$p \in \CC_{n-1}\brs{x}$
+עבורו
+\[ \text{.} \forall j \in [n]: p\prs{x_j} = y_j \]
+פולינום זה נקרא
+\emph{פולינום האינטרפולציה של לגרנג'}.
+
+\item 
+היעזרו בסעיפים הקודמים כדי להראות ש־%
+$T$
+נורמלי אם ורק אם קיים פולינום
+$p \in \CC_{\dim\prs{V} - 1}\brs{x}$
+עבורו
+\[\text{.} T^* = p\prs{T}\]
+\end{enumerate}
+\end{exercise}
+
+\vspace{10pt}
+
+עבור התרגיל הבא, נזכיר כי הגדרנו בתרגול את
+\emph{הרדיוס הספקטרלי}
+של אופרטור
+$T$
+בתור
+\begin{align*}
+r_\sigma\prs{T} = \max_{\lambda \in \sigma\prs{T}} \abs{\lambda}
+\end{align*}
+כאשר
+$\sigma\prs{T}$
+היא קבוצת הערכים העצמיים של
+$T$
+(שנקראת גם \emph{הספקטרום} של
+$T$).
+
+\begin{exercise}
+\begin{enumerate}
+\item
+יהי
+$T \in \End_\CC\prs{V}$
+הרמיטי עם
+$r_\sigma\prs{T} \leq 1$.
+מיצאו
+$S \in \End_\CC\prs{V}$
+אוניטרי עבורו
+\begin{align*}
+\text{.} T = \frac{S + S^*}{2}
+\end{align*}
+
+\item יהי
+$T \in \End_\CC\prs{V}$.
+הוכיחו כי
+$T$
+ניתן לכתיבה כצירוף לינארי של ארבעה אופרטורים אוניטריים.
+\end{enumerate}
+\end{exercise}
+
+\end{document}

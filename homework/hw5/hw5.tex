@@ -1,0 +1,187 @@
+\documentclass[a4paper,10pt,twoside,openany]{article}
+
+\usepackage[lang=hebrew]{maths}
+\usepackage{hebrewdoc}
+\usepackage{stylish}
+\usepackage{lipsum}
+\let\bs\blacksquare
+
+\setlength{\parindent}{0pt}
+
+%%%%%%%%%%%%
+% Styling %
+%%%%%%%%%%%%
+
+\usepackage{enumitem}
+
+%%%%%%%%%%%%%
+% Counters  %
+%%%%%%%%%%%%%
+
+\setcounter{section}{1}     
+            
+%BIBLIOGRAPHY
+\usepackage[
+backend=biber,
+style=alphabetic,
+]{biblatex}
+\addbibresource{bibliography.bib} %Imports bibliography file
+
+%%%%%%%%%%
+% Title  %
+%%%%%%%%%%
+\title{
+אלגברה ב' - גיליון תרגילי בית 5 \\
+ההעתקה הצמודה
+\\
+\vspace{1cm}
+\large{תאריך הגשה: 15.12.2026}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\vspace{-15pt}
+
+\begin{exercise}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי מעל
+$\FF$
+ויהיו
+$U,W \leq V$.
+נזכיר כי
+$P_U, P_W$
+ההטלות האורתוגונליות על
+$U,W$
+בהתאמה.
+
+\begin{enumerate}
+\item הוכיחו כי
+$P_U P_W$
+הטלה אורתוגונלית אם ורק אם
+$P_U P_W = P_W P_U$.
+
+\item במקרה זה, מיצאו תת־מרחב
+$X \leq V$
+עבורו
+$P_U P_W = P_X$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+יהי
+$V$
+מרחב מכפלה פנימית ממשי ממימד סופי
+$n \geq 2$,
+ויהי
+\begin{align*}
+A \colon \End_\RR\prs{V} &\to \End_\RR\prs{V} \\
+\text{.} \hphantom{alalalalalal} T &\mapsto T^*
+\end{align*}
+מיצאו את הערכים העצמיים של
+$A$.
+\end{exercise}
+
+\begin{exercise}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי מעל
+$\CC$,
+יהי
+$T \in \End_{\mbb{C}}\prs{V}$
+ויהי
+$a \in \mbb{C}$
+עבורו
+$\abs{a} \neq 1$.
+
+\begin{enumerate}
+\item הראו כי אם
+$T^* = aT$
+אז
+$T = 0$.
+
+\item נניח כי
+$T$
+נורמלי (כלומר, $T^* T = T T^*$), ויהי
+$S = T - a T^*$.
+הוכיחו כי
+$\ker\prs{T} = \ker\prs{S}$.
+
+\item
+נניח בנוסף כי
+$a \neq 0$
+וכי
+$\dim\prs{V} \geq 2$.
+מיצאו
+$T \in \End_{\mbb{C}}\prs{V}$
+עבורו
+\[\text{.} \ker\prs{T} \neq \ker\prs{T - a T^*}\]
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+תהי
+$T \in \hom_\RR\prs{\RR^m, \RR^n}$
+ונסתכל על המערכת
+\begin{align}
+T\prs{x} = b \label{equation:linear-equation}
+\end{align}
+כאשר
+$x \in \RR^m, b \in \RR^n$.
+
+נניח כי
+$b \notin \im\prs{T}$,
+ונרצה במקרה זה למצוא פתרון מקורב למערכת
+\eqref{equation:linear-equation}.
+
+\begin{enumerate}
+\item 
+מיצאו את הוקטור
+$\tilde{b} \in \RR^n$
+הקרוב ביותר ל־%
+$b$
+עבורו יש פתרון למערכת
+\[\text{.} T\prs{x} = \tilde{b}\]
+
+\item
+הוכיחו כי קיים וקטור
+$\tilde{x} \in \RR^m$
+מנורמה המינימלית עבורו
+$T\prs{\tilde{x}} = \tilde{b}$,
+וכי זה הפתרון היחיד למערכת זאת השייך ל־%
+$\im\prs{T^*}$.
+
+\item
+נתון חיישן משקל קפיצי שמודד כוח
+$F$
+ומחזיר בקירוב מדידה
+$y = a + bF$
+של תזוזת הקפיץ, עבור קבועים
+$a,b \in \RR$.
+נערך ניסוי כדי למצוא את הקבועים
+$a,b$
+המתארים את החיישן בקירוב הכי טוב.
+
+עבור מדידות
+$\prs{\pmat{F_i, y_i}}_{i \in \brs{n}}$
+נגיד כי
+\emph{סכום ריבועי השאריות}
+הוא
+\begin{align*}
+\text{.} E\prs{a,b} \coloneqq \sum_{i \in \brs{n}} \prs{y_i - \prs{a + b F_i}}^2
+\end{align*}
+סכום זה הוא מדד נפוץ מאוד במדע עבור השגיאה בין מדידות למודל.
+
+עבור ערכים
+$F = 0, 1, 2 \prs{\mathrm{N}}$
+החיישן מדד את הערכים
+$y = 2, 3, 10 \prs{\mathrm{mm}}$.
+מיצאו בעזרת הסעיפים הקודמים את הערכים
+$\tilde{a}, \tilde{b}$
+עבורם סכום ריבועי השאריות $E\prs{\tilde{a}, \tilde{b}}$ מינימלי, והסבירו למה אלו יחידים.
+\end{enumerate}
+\end{exercise}
+
+\end{document}
