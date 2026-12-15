@@ -1,0 +1,221 @@
+\documentclass[a4paper,10pt,twoside,openany]{article}
+
+\usepackage[lang=hebrew]{maths}
+\usepackage{hebrewdoc}
+\usepackage{stylish}
+\usepackage{lipsum}
+\let\bs\blacksquare
+
+\setlength{\parindent}{0pt}
+
+%%%%%%%%%%%%
+% Styling %
+%%%%%%%%%%%%
+
+\usepackage{enumitem}
+
+%%%%%%%%%%%%%
+% Counters  %
+%%%%%%%%%%%%%
+
+\setcounter{section}{1}     
+
+%%%%%%%%%%
+% Title  %
+%%%%%%%%%%
+\title{
+אלגברה ב' - שאלות נכון%
+\textbackslash%
+לא נכון על מרחבי מכפלה פנימית
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\vspace{-15pt}
+
+עבור כל אחת מהטענות הבאות, קיבעו אם היא נכונה או לא והוכיחו את טענתכן או מיצאו דוגמה נגדית והראו שהיא אכן מהווה דוגמה נגדית.
+
+\begin{enumerate}
+\item יהי
+$V$
+מרחב וקטורי ממשי ממימד
+$n \geq 2$.
+אז יש אינסוף מכפלות פנימיות על
+$V$.
+
+\item לכל
+$\phi \in \prs{\RR_n\brs{x}}'$
+קיימים
+$k \in \NN_+$
+וגם
+$x_1, \ldots, x_k, \alpha_1, \ldots, \alpha_k \in \RR$
+עבורם
+\[\text{.} \forall p \in \RR_n\brs{x}: \phi\prs{p} = \sum_{i \in [k]} \alpha_i p\prs{x_i}\]
+
+\item יהי
+$V$
+מרחב מכפלה פנימית ממשי ממימד
+$n \geq 2$
+עם שתי מכפלות פנימיות
+$\trs{\cdot, \cdot}_1, \trs{\cdot, \cdot}_2$.
+אז יש קבוע
+$C > 0$
+עבורו
+\begin{align*}
+\text{.} \forall v \in V: \trs{v,v}_1 \leq C \trs{v,v}_2
+\end{align*}
+
+\item יהי
+$V$
+מרחב מכפלה פנימית ממשי
+ממימד
+$n \geq 2$
+עם שתי מכפלות פנימיות
+$\trs{\cdot, \cdot}_1, \trs{\cdot, \cdot}_2$.
+אז יש קבוע
+$C > 0$
+עבורו
+\begin{align*}
+\text{.} \forall u,v \in V: \trs{u,v}_1 \leq C \trs{u,v}_2
+\end{align*}
+
+\item יהי
+$V$
+מרחב מכפלה פנימית ממשי ממימד
+$n \geq 2$.
+אז יש אינסוף בסיסים אורתונורמליים של
+$V$.
+
+\item יהי
+$V$
+מרחב מכפלה פנימית ממשי ממימד
+$n \geq 2$
+ויהי
+$T \in \End\prs{V}$
+אורתוגונלי. אז
+$T$
+לכסין.
+
+\item תהי
+$A \in \Mat_n\prs{\RR}$
+סימטרית, עבור
+$n \geq 2$.
+אז יש אינסוף מטריצות אורתוגונליות שונות
+$P \in \Mat_n\prs{\RR}$
+עבורן
+$P^{-1} A P$
+אלכסונית.
+
+\item תהי
+$P \in \Mat_n\prs{\RR}$
+אורתוגונלית ותהיינה
+$A,B \in \Mat_n\prs{\RR}$
+עבורן
+$B = P^{-1} A P$.
+אז
+$A$
+סימטרית אם ורק אם
+$B$
+סימטרית.
+
+\item תהי
+$A \in \Mat_n\prs{\CC}$
+סימטרית. אז
+$A$
+לכסינה.
+
+\item יהי
+$V$
+מרחב מכפלה פנימית ממשי ממימד
+$n \geq 2$,
+ויהי
+$W \leq V$
+תת־מרחב עם בסיס
+$\prs{w_1, \ldots, w_m}$.
+אז ההטלה על
+$W$
+היא
+\begin{align*}
+\text{.} P_W\prs{v} = \sum_{i \in [m]} \trs{v, w_i} w_i
+\end{align*}
+
+\item יהי
+$V$
+מרחב מכפלה פנימית אינסוף־מימדי ויהי
+$\phi \in V'$.
+אז קיים
+$w \in V$
+עבורו
+$\phi\prs{v} = \trs{v, w}$
+לכל
+$v \in V$.
+
+\item יהי
+$V$
+מרחב מכפלה פנימית ממשי ממימד
+$n \geq 2$,
+ויהי
+$W \leq V$
+עם בסיס
+$\prs{w_1, \ldots, w_m}$.
+נסתכל על בסיס
+\[\mcal{B} \coloneqq \prs{u_1, \ldots, u_{n-m}, w_1, \ldots, w_m}\]
+של
+$V$
+ועל הבסיס
+\[\mcal{C} \coloneqq \prs{v_1, \ldots, v_n}\]
+המתקבל מהפעלת תהליך גרם־שמידט על
+$\mcal{B}$.
+אז
+$W$
+נפרש על ידי חלק מהוקטורים ב־%
+$\mcal{C}$.
+
+\item יהי
+$V$
+מרחב מכפלה פנימית ממשי ממימד
+$n \geq 2$,
+ויהי
+$W \leq V$
+עם בסיס
+$\prs{w_1, \ldots, w_m}$.
+נסתכל על בסיס
+\[\mcal{B} \coloneqq \prs{u_1, \ldots, u_{n-m}, w_1, \ldots, w_m}\]
+של
+$V$
+ועל הבסיס
+\[\mcal{C} \coloneqq \prs{v_1, \ldots, v_n}\]
+המתקבל מהפעלת תהליך גרם־שמידט על
+$\mcal{B}$.
+אז
+$W^\perp$
+נפרש על ידי חלק מהוקטורים ב־%
+$\mcal{C}$.
+
+\item על כל מרחב וקטורי ממשי סוף־מימדי אפשר להגדיר מכפלה פנימית.
+
+\item יהי
+$V$
+מרחב מכפלה פנימית ממשי סוף־מימדי.
+אוסף האופרטורים הצמודים־לעצמם מעל
+$V$
+הוא מרחב וקטורי.
+
+\item יהי
+$V$
+מרחב מכפלה פנימית ממשי סוף־מימדי.
+אוסף האופרטורים האורתוגונליים מעל
+$V$
+הוא מרחב וקטורי.
+
+\item יהי
+$V$
+מרחב מכפלה פנימית ממשי סוף־מימדי.
+אוסף האופרטורים הנורמליים מעל
+$V$
+הוא מרחב וקטורי.
+\end{enumerate}
+
+\end{document}

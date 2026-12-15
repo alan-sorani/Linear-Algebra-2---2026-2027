@@ -5367,6 +5367,353 @@ $S$.
 \end{remark}
 
 \begin{exercisechap}
+\begin{enumerate}
+\item יהי
+$V$
+מרחב מכפלה פנימית מרוכב סוף־מימדי ויהי
+$T \in \End_\CC\prs{V}$
+נורמלי עבורו
+$T^9 = T^8$.
+הוכיחו כי
+$T$
+הרמיטי וכי
+$T^2 = T$.
+
+\item
+מיצאו דוגמה לאופרטור
+$T$
+על מרחב מכפלה פנימית מרוכב סוף־מימדי, עבורו
+$T^9 = T^8$
+אבל
+$T^2 \neq T$.
+\end{enumerate}
+\end{exercisechap}
+
+\begin{solution}
+\begin{enumerate}
+\item
+לפי משפט הפירוק הספקטרלי, קיים בסיס אורתונורמלי
+$\mcal{B}$
+וקיימות
+$\lambda_1, \ldots, \lambda_n \in \CC$
+כך שמתקיים
+\begin{align*}
+\text{.} \brs{T}_{\mcal{B}} = \diag\prs{\lambda_1, \ldots, \lambda_n}
+\end{align*}
+אז
+\begin{align*}
+\text{.} \diag\prs{\lambda_1^9, \ldots, \lambda_n^9} = \brs{T^9}_{\mcal{B}} = \brs{T^8}_{\mcal{B}} = \diag\prs{\lambda_1^8, \ldots, \lambda_n^8}
+\end{align*}
+ולכן
+$\lambda_j^9 = \lambda_j^8$
+לכל
+$j \in [n]$.
+נחלק את שני האגפים ב־%
+$\lambda_j^7$
+ונקבל כי
+$\lambda_j^2 = \lambda_j$.
+אז
+\begin{align*}
+\text{,} \brs{T^2}_{\mcal{B}} = \diag\prs{\lambda_1^2, \ldots, \lambda_n^2} = \diag\prs{\lambda_1, \ldots, \lambda_n} = \brs{T}_{\mcal{B}}
+\end{align*}
+ולכן
+$T^2 = T$,
+כנדרש.
+
+\item
+לפי הסעיף הקודם, כדי למצוא
+$T$
+המקיים את הנדרש, נצטרף לקחת
+$T$
+שאינו נורמלי. אופרטור נורמלי הינו לכסין אורתוגונלית, ולכן ננסה למצוא אופרטור
+$T$
+שאינו לכסין ועבורו
+$T^9 = T^8$
+אבל
+$T^2 \neq T$.
+
+אם אופרטור מקיים
+$T^2 = T$,
+מהפעלת
+$T$
+על שני האגפים מתקיים גם
+$T^3 = T^2 = T$,
+ובאינדוקציה נקבל כי
+$T^k = T$
+לכל
+$k \in \NN$.
+לכן, די למצוא אופרטור שלא מקיים זאת, למשל אופרטור שחזקה עבורו
+$T^3 = 0$
+וגם
+$T^2 \neq 0$.
+
+נבנה אופרטור כזה
+$T \in \End_\CC\prs{\CC^3}$
+על ידי כך שנבחר וקטור,
+$e_3$
+ונגדיר את
+$T$
+על איברי הבסיס כך שיתקיים
+\begin{align*}
+T\prs{e_3} &= e_2 \\
+T\prs{e_2} &= e_1 \\
+\text{,} T\prs{e_1} &= 0
+\end{align*}
+כלומר
+\begin{align*}
+\text{.} T\prs{e_i} \coloneqq \fcases{
+e_{i-1} & i > 1 \\
+0 & i = 1
+}
+\end{align*}
+אז
+$T^2\prs{e_3} = T\prs{e_2} = e_1$
+ולכן
+$T^2 \neq 0$,
+אבל
+\begin{align*}
+T^3\prs{e_1} &= T^2\prs{T\prs{e_1}} = T^2\prs{0} = 0 \\
+T^3\prs{e_2} &= T^2\prs{T\prs{e_2}} = T^2\prs{e_1} = T\prs{T\prs{e_1}} = T\prs{0} = 0 \\
+T^3\prs{e_3} = T^2\prs{e_2} = T\prs{e_1} = 0
+\end{align*}
+ולכן
+$T^3 = 0$.
+\end{enumerate}
+\end{solution}
+
+\begin{exercisechap}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי מעל
+$\CC$,
+ויהי
+$T \in \End_\CC\prs{V}$
+הרמיטי כך שהערכים העצמיים של
+$T$
+הם
+$2,3$.
+הוכיחו כי
+\begin{align*}
+\text{.} T^2 - 5T + 6 \id_V = 0
+\end{align*}
+\end{exercisechap}
+
+\begin{solution}
+לפי משפט הפירוק הספקטרלי, קיים
+$\mcal{B}$
+אורתונורמלי וקיימות
+$\lambda_1,\ ldots, \lambda_n \in \CC$
+כך שמתקיים
+\begin{align*}
+\text{.} \brs{T}_{\mcal{B}} = \diag\prs{\lambda_1, \ldots, \lambda_n}
+\end{align*}
+אז
+\begin{align*}
+\text{.} \brs{T^2 - 5T + 6\id_V}_{\mcal{B}} = \diag\prs{\lambda_1^2 - 5 \lambda_1 + 6, \ldots, \lambda_n^2 - 5 \lambda_n + 6}
+\end{align*}
+לכן, לכל
+$j \in [n]$
+מתקיים
+\begin{align*}
+\lambda_j^2 - 5 \lambda_j + 6 = \prs{\lambda_j - 2} \prs{\lambda_j - 3} = 0
+\end{align*}
+כאשר השוויון האחרון מתקבל מההנחה שלפיה
+$\lambda_j \in \set{2,3}$
+לכל
+$j \in [n]$,
+שכן
+$\set{\lambda_j}_{j \in [n]}$
+הערכים העצמיים של
+$T$.
+\end{solution}
+
+\begin{exercisechap}
+\begin{enumerate}
+\item יהי
+$T$
+אופרטור נורמלי על מרחב מכפלה פנימית סוף־מימדי מרוכב
+$\CC$,
+יהיו
+$0 < \lambda < \mu$
+ערכים עצמיים ממשיים חיוביים שונים של
+$T$,
+ותהי
+$\alpha \in \prs{\lambda, \mu}$.
+
+הוכיחו שקיים
+$v \in V$
+עבורו
+$\norm{v} = 1$
+וגם
+$\norm{T\prs{v}} = \alpha$.
+
+\item
+תהי
+\begin{align*}
+\text{.} A = \frac{1}{2} \pmat{
+3 & -1 \\
+-1 & 3} \in \Mat_2\prs{\CC}
+\end{align*}
+מיצאו וקטור
+$v \in \RR^2$
+עבורו
+$\norm{Av} = \sqrt{2}$.
+\end{enumerate}
+\end{exercisechap}
+
+\begin{solution}
+\begin{enumerate}
+\item יהיו
+$u,v \in V$
+עבורם
+$T\prs{u} = \lambda u, T\prs{v} = \mu v$.
+ידוע כי עבור אופרטור נורמלי, וקטורים עצמיים של ערכים עצמיים שונים הינם ניצבים. לכן
+$u \perp v$.
+
+נסתכל על וקטור יחידה
+$w = au + bv$
+עבור
+$a,b$
+ממשיים חיוביים.
+מתקיים מפיתגורס
+\begin{align*}
+\text{.} 1 = \norm{w}^2 = \norm{au}^2 + \norm{bv}^2 = a^2 \norm{u}^2 + b^2 \norm{v}^2 
+\end{align*}
+כיוון שכפולה של וקטור עצמי היא וקטור עצמי, נוכל להניח כי
+$u,v$
+הינם מנורמה
+$1$.
+אז
+\begin{align*}
+\text{,} 1 = \norm{w}^2 = a^2 + b^2
+\end{align*}
+ולכן
+$b = \sqrt{1 - a^2}$
+ונקבל כי
+\begin{align*}
+\text{.} w = a^2 u + \sqrt{1 - a^2} v
+\end{align*}
+אז
+\begin{align*}
+\norm{T\prs{w}} &= \norm{a^2 T\prs{u} + \prs{1 - a^2} T\prs{v}}
+\\&=
+a^2 \norm{T\prs{u}} + \prs{1 - a^2} \norm{T\prs{v}}
+\\&=
+a^2 \norm{\lambda u} + \prs{1 - a^2} \norm{\mu v}
+\\&=
+a^2 \abs{\lambda} + \prs{1 - a^2} \abs{\mu}
+\\&=
+a^2 \lambda + \prs{1 - a^2} \mu
+\end{align*}
+ונראה שקיים
+$a \in \prs{0,1}$
+עבורו זה שווה
+$\alpha$.
+
+נסמן
+$w\prs{a} \coloneqq a u + \sqrt{1 - a^2} v$
+וגם
+\[\text{.} f\prs{a} = \norm{T\prs{w_a}} = a^2 \lambda + \prs{1 - a^2} \mu\]
+אז
+\begin{align*}
+f\prs{0} &= \mu \\
+f\prs{1} &= \lambda
+\end{align*}
+וגם
+$f \colon \RR \to \RR$
+רציפה, ולכן מערך הביניים קיים
+$a_0 \in \prs{0,1}$
+עבורו
+$\norm{T\prs{w_a}} = f\prs{a_0} = \alpha$.
+
+מצאנו
+$w_a \in V$
+מנורמה
+$1$
+ועבורו
+$\norm{T\prs{w_a}} = \alpha$,
+כנדרש.
+
+\item
+נמצא קודם את הערכים העצמיים של
+$A$.
+אם נסמנן
+$\lambda, \mu$
+נקבל כי
+$\lambda + \mu = \tr\prs{A} = 3$
+וגם
+$\lambda \mu = \det\prs{A} = \frac{9}{4} - \frac{1}{4} = 2$.
+לכן הערכים העצמיים של
+$A$
+הם
+$1, 2$.
+
+נסמן ב־%
+$T = T_A$
+את אופרטור הכפל משמאל ב־%
+$A$,
+וכיוון ש־%
+$A$
+הרמיטית, נקבל כי
+$T$
+הרמיטי:
+\begin{align*}
+\text{.} \brs{T^*}_{\mcal{E}} = \brs{T}_{\mcal{E}}^* = A^* = A = \brs{T}_{\mcal{E}}
+\end{align*}
+נמצא בסיס אורתונורמלי מלכסן של
+$T$.
+
+לצורך כך, נמצא וקטורים עצמיים ונבצע את תהליך גרם־שמידט על כל מרחב עצמי בנפרד, כפי שעשינו בתרגיל קודם.
+
+מתקיים
+\begin{align*}
+A - I = \pmat{\frac{1}{2} & - \frac{1}{2} \\ - \frac{1}{2} & \frac{1}{2}}
+\end{align*}
+והעמודות נגדיות אחת של השנייה, לכן
+$e_1 + e_2$
+וקטור עצמי של
+$1$,
+ולאחר נרמול נקבל את הוקטור
+$v_1 = \frac{e_1 + e_2}{\sqrt{2}}$.
+
+מתקיים גם
+\[A - 2I = \pmat{-\frac{1}{2} & - \frac{1}{2} \\ - \frac{1}{2} & -\frac{1}{2}}\]
+ולכן
+$e_1 - e_2$
+וקטור עצמי של
+$2$
+ולאחר נרמול נקבל
+$v_2 \coloneqq \frac{e_1 - e_2}{\sqrt{2}}$.
+
+עבור
+$a \in \prs{0,1}$
+נסמן
+\begin{align*}
+\text{,} v\prs{a} = a v_1 + \sqrt{1 - a^2} v_2
+\end{align*}
+ואז
+$\norm{v\prs{a}} = 1$
+לכל
+$a \in \prs{0,1}$,
+ונמצא ערך עבורו
+$\norm{A v\prs{a}} = \sqrt{2}$.
+
+ מחישוב בסעיף הקודם מתקיים
+\begin{align*}
+\norm{A v\prs{a}} = a^2 \cdot 1 + \prs{1 - a^2} \cdot 2 = a^2 + 2 - 2 a^2 = - a^2 + 2
+\end{align*}
+ולכן כדי לקבל
+$\norm{A v\prs{a}}^2 = \sqrt{2}$
+צריך להתקיים
+$\sqrt{2} = -a^2 + 2$.
+זה מתקיים בדיוק כאשר
+$a^2 = 2 - \sqrt{2}$,
+כלומר עבור
+$a = \sqrt{2 - \sqrt{2}}$.
+\end{enumerate}
+\end{solution}
+
+\begin{exercisechap}
 אופרטור
 $A \in \End_\FF\prs{V}$
 נקרא
