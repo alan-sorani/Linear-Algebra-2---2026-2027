@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.3.29)  22 DEC 2026 10:34
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.3.29)  22 DEC 2026 15:32
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2105,14 +2105,14 @@ LaTeX Warning: Command \j invalid in math mode on input line 6379.
 
 Missing character: There is no ȷ in font cmmi7!
 [56] [57]
-Overfull \hbox (6.68417pt too wide) in paragraph at lines 6645--6654
+Overfull \hbox (6.68417pt too wide) in paragraph at lines 6615--6624
 [][][]\TU/Calibri(0)/m/n/10 יהיו $\OML/cmm/m/it/10 V; W$ \TU/Calibri(0)/m/n/10 
 מרחבי מכפלה פנימית מעל שדה $\U/msb/m/n/10 F$\TU/Calibri(0)/m/n/10 . נגיד כי $\O
 ML/cmm/m/it/10 V; W$ \TU/Calibri(0)/m/it/10 איזומטריים[]
  []
 
 [58]
-Overfull \hbox (2.68059pt too wide) in paragraph at lines 6797--6812
+Overfull \hbox (2.68059pt too wide) in paragraph at lines 6769--6784
 [][][]\TU/Calibri(0)/m/n/10 מתקיים כי $\OML/cmm/m/it/10 ^^Z[] [] ; ^^Z[] []$ \T
 U/Calibri(0)/m/n/10 הן עמודות $\OML/cmm/m/it/10 A[]$\TU/Calibri(0)/m/n/10 , שהי
 נן בסיס אורתונורמלי של $\U/msb/m/n/10 R[]$\TU/Calibri(0)/m/n/10 . לכן, $\OMS/cm
@@ -2125,7 +2125,7 @@ sy/m/n/10 E \OT1/cmr/m/n/10 = []$ \TU/Calibri(0)/m/n/10 בסיס אורתונו�
 
 ]
 
-LaTeX Warning: Empty bibliography on input line 7153.
+LaTeX Warning: Empty bibliography on input line 7125.
 
 \tf@thm=\write8
 \openout8 = `algebra_2_recitations.thm'.

@@ -32,7 +32,7 @@ style=alphabetic,
 %%%%%%%%%%
 \title{
 אלגברה ב' - גיליון תרגילי בית 7 \\
-אופרטורים חיוביים, איזומטריות, וערכים עצמיים של אופרטורים צמודים לעצמם והרמיטיים
+אופרטורים חיוביים ואיזומטריות
 \\
 \vspace{1cm}
 \large{תאריך הגשה: 30.12.2026}
@@ -130,7 +130,7 @@ $w \in \Span\prs{v}^\perp$.
 נסמנו
 $R_v$
 ונסמן גם
-$R \coloneqq R_{e_1}$.
+$R \coloneqq R_{e_2}$.
 
 \begin{enumerate}
 \item תהי
@@ -172,89 +172,6 @@ $T \in \End_\RR\prs{\RR^3}$
 הוא הרכבה של לכל היותר
 $3$
 שיקופים.
-\end{enumerate}
-\end{exercise}
-
-\begin{exercise}
-יהי
-$V$
-מרחב מכפלה פנימית ממימד
-$n$
-ויהי
-$T \in \End_\FF\prs{V}$
-עבורו
-$T^* = T$
-ועם ערכים עצמיים
-$\lambda_1 \geq \ldots \geq \lambda_n$.
-
-\begin{enumerate}
-\item (אי־שוויון פואנקרה)
-יהי
-$U \leq V$
-תת־מרחב ממימד
-$k \in \brs{n}$.
-הוכיחו שקיים וקטור יחידה
-$u \in U$
-(כלומר וקטור מנורמה 1) עבורו
-\begin{align*}
-\trs{T\prs{u}, u} \leq \lambda_k
-\end{align*}
-ווקטור יחידה
-$u' \in U$
-עבורו
-\begin{align*}
-\text{.} \trs{T\prs{u'}, u'} \geq \lambda_{n-k+1}
-\end{align*}
-
-\item (עקרון ה־%
-\textenglish{min-max}
-של
-\textenglish{Courant-Fischer-Weyl})
-הוכיחו בעזרת אי־שוויון פואנקרה כי
-\begin{align}
-\forall k \in \brs{n} : \lambda_k &= \max_{\substack{U \leq V \\ \dim\prs{U} = k}} \min_{u \in U \setminus \set{0}} R_T\prs{u} \\
-\text{.} \forall k \in [n]: \lambda_k &= \min_{\substack{U \leq V \\ \dim\prs{U} = n - k +1}} \max_{u \in U \setminus \set{0}} R_T\prs{u}
-\end{align}
-\item תהי
-$A \in \Mat_n\prs{\RR}$
-סימטרית ונגדיר
-\begin{align*}
-q \colon \RR^n &\to \RR \\
-\text{.} \hphantom{laa} v &\mapsto v^t A v
-\end{align*}
-יהיו
-$\lambda_1 \geq \lambda_2 \geq \ldots \geq \lambda_n$
-הערכים העצמיים של
-$A$
-כולל ריבויים.
-הוכיחו כי
-$\lambda_k > 0$
-אם ורק אם קיים
-$U \leq \RR^n$
-ממימד
-$k$
-כך שמתקיים
-$q\prs{u} > 0$
-לכל
-$u \in U \setminus \set{0}$.
-
-\item תהי
-$A$
-כמו מקודם ותהי
-$P \in \Mat_n\prs{\RR}$
-הפיכה. נסמן ב־%
-$n_+\prs{X}$
-את סכום הריבויים האלגבריים של הערכים העצמיים החיוביים של מטריצה
-$X$
-וב־%
-$n_-\prs{X}$
-את סכום הריבויים האלגבריים של הערכים העצמיים השליליים שלה.
-
-הוכיחו כי
-\begin{align*}
-n_+\prs{P^T A P} &= n_+\prs{A} \\
-\text{.} n_-\prs{P^T A P} &= n_-\prs{A}
-\end{align*}
 \end{enumerate}
 \end{exercise}
 

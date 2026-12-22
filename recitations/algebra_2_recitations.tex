@@ -6244,7 +6244,7 @@ $\brs{T}_{\mcal{B}}$
 אלכסונית עם ערכים אי־שליליים על האלכסון.
 \item קיים
 $S \in \End_\FF\prs{V}$
-אי־שלילי עבורו
+מוגדר אי־שלילית עבורו
 $T = S^2$.
 \item קיים
 $S \in \End_\FF\prs{V}$
@@ -6319,7 +6319,7 @@ $T = T_A$
 אופרטור הכפל משמאל ב־%
 $A$.
 האם
-$A$
+$T$
 מוגדר אי־שלילית?
 \end{exercisechap}
 
@@ -6358,7 +6358,7 @@ $T^* = T$.
 
 הוכיחו או הפריכו את הטענה ש־%
 $T$
-אי־שלילי אם ורק אם
+מוגדר אי־שלילית אם ורק אם
 \begin{align*}
 \text{.} \forall j \in [n]: \trs{T\prs{v_j}, v_j} \geq 0
 \end{align*}
@@ -6367,7 +6367,7 @@ $T$
 \begin{solution}
 אם
 $T$
-אי־שלילי, מתקיים האי־שוויון לכל
+מוגדר אי־שלילית, מתקיים האי־שוויון לכל
 $j$
 כיוון שמתקיים
 $\trs{T\prs{v}, v} \geq 0$
@@ -6434,9 +6434,9 @@ $S,T \in \End_\FF\prs{V}$
 
 \begin{enumerate}
 \item $S + T$
-אי־שלילי.
+מוגדר אי־שלילית.
 \item $S \circ T$
-אי־שלילי.
+מוגדר אי־שלילית.
 \end{enumerate}
 \end{exercisechap}
 
@@ -6611,36 +6611,6 @@ $\FF^m$
 \end{enumerate}
 \end{proposition}
 
-\begin{exercisechap}
-יהיו
-$V,W$
-מרחבי מכפלה פנימית מעל שדה
-$\mbb{F}$
-ותהי
-$T \in \Hom_\FF\prs{V,W}$
-איזומטריה.
-יהי
-$\mcal{B} = \prs{v_1, \ldots, v_n}$
-בסיס אורתונורמלי של
-$V$.
-אז
-$T\prs{\mcal{B}} \coloneqq \trs{T\prs{v_1}, \ldots, T\prs{v_n}}$
-הינו בסיס אורתונורמלי של
-$W$.
-\end{exercisechap}
-
-\begin{solution}
-לכל
-$i,j \in \brs{n}$
-מתקיים
-\begin{align*}
-\trs{T\prs{v_i}, T\prs{v_j}} &= \trs{v_i, v_j} = \delta_{i,j}
-\end{align*}
-ולכן הבסיס
-$\prs{T\prs{v_1}, \ldots, T\prs{v_n}}$
-גם הוא אורתונורמלי.
-\end{solution}
-
 \begin{definition}[מרחבי מכפלה פנימית איזומטריים]
 יהיו
 $V,W$
@@ -6649,7 +6619,7 @@ $\mbb{F}$.
 נגיד כי
 $V,W$
 \emph{איזומטריים}
-אם קיימת איזומטריה
+אם קיימת איזומטריה הפיכה
 $T \in \Hom_\FF\prs{V,W}$.
 \end{definition}
 
@@ -6668,9 +6638,10 @@ $\dim_\FF\prs{V} = \dim_\FF\prs{W}$.
 \begin{solution}
 נניח כי
 $V,W$
-איזומטריים, ולכן קיימת איזומטריה
-$T \in \Hom_\FF\prs{V,W}$.
-אך מהטענה, איזומטריה היא בפרט הפיכה, ולכן
+איזומטריים. לכן קיימת איזומטריה
+$T \in \Hom_\FF\prs{V,W}$
+הפיכה,
+ולכן
 $V,W$
 איזומורפיים ולכן בעלי אותו מימד.
 
@@ -6697,7 +6668,8 @@ $T$
 $\mcal{B}$
 לבסיס אורתונורמלי
 $\mcal{C}$,
-ולפי התרגיל הקודם נקבל כי היא איזומטריה.
+ולפי התרגיל הקודם נקבל כי היא איזומטריה. היא גם הפיכה עם הופכית
+$T^{-1}\prs{w_i} = v_i$.
 \end{solution}
 
 כעת נעבור לדבר על איזומטריות ממרחב וקטורי לעצמו. לפי התנאים השקולים אלו מקיימות
@@ -6957,7 +6929,7 @@ $T^* = T$
 $\mcal{B} \coloneqq \prs{v_1, \ldots, v_n}$
 עבורו
 \begin{align*}
-\text{.} \brs{T}_{\mcal{B}} = \diag\prs{\lambda_1,\ ldots, \lambda_n}
+\text{.} \brs{T}_{\mcal{B}} = \diag\prs{\lambda_1,\ldots, \lambda_n}
 \end{align*}
 
 מתקיים
