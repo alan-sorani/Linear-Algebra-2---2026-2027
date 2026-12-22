@@ -6168,6 +6168,984 @@ $G = F^{-1}$,
 \end{enumerate}
 \end{solution}
 
+\section{אופרטורים מוגדרים חיובית}
+
+\begin{definition}[אופרטור מוגדר אי־שלילית%
+\textbackslash%
+חיובית%
+\textbackslash%
+אי־חיובית%
+\textbackslash%
+שלילית]
+אופרטור
+$T$
+על מרחב מכפלה פנימית
+$V$
+נקרא
+\emph{מוגדר חיובית}
+אם
+$T^* = T$
+וגם
+\begin{align} \label{equation:positive-operator}
+\text{.} \forall v \in V \setminus \set{0}: \trs{T\prs{v}, v} \geq 0
+\end{align}
+באותו אופן נגיד כי הוא
+\emph{מוגדר חיובית%
+\textbackslash%
+אי־חיובית%
+\textbackslash%
+שלילית} אם הביטוי
+$\trs{T\prs{v}, v}$
+הינו חיובי%
+\textbackslash%
+אי־חיובי%
+\textbackslash%
+שלילי, בהתאמה.
+\end{definition}
+
+\begin{remark}
+\emph{הטרמינולוגיה עבור אופרטורים כאלו משתנה בין מקורות, ואין מוסכמה בנושא.}
+
+בספר
+\textenglish{(Linear Algebra Done Right)}
+אופרטורים מוגדרים אי־שלילית נקראים
+\textenglish{\emph{positive operators}},
+כלומר אופרטורים חיוביים. לפעמים אלו נקראים גם
+\textenglish{\emph{positive (semi-)definite operators}}
+או בעברית
+ אופרטורים מוגדרים חיובית או מוגדרים חיובית למחצה. במקרים אלו, אופרטורים עבורם יש אי־שוויון חזק ב־%
+\eqref{equation:positive-operator}
+נקראים חיוביים לחלוטין, או מוגדרים חיובית לחלוטין, או מוגדרים חיובית, בהתאמה.
+
+בחרנו בקורס בטרמינולוגיה פחות מבלבלת, כיוון שהשם של האופרטור מתאים לאי־שוויון המופיע במשוואה, ובחרנו לשמור על המילה "מוגדר" שכן יש במתמטיקה משמעויות נוספות למושגים
+"אופרטור חיובי" או "מטריצה חיובית".
+\end{remark}
+
+\begin{proposition}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי ויהי
+$T \in \End_\FF\prs{V}$.
+התנאים הבאים שקולים.
+
+\begin{enumerate}
+\item $T$
+מוגדר אי־שלילית.
+\item $T^* = T$
+והערכים העצמיים של
+$T$
+אי־שליליים.
+\item קיים בסיס אורתונורמלי
+$\mcal{B}$
+של
+$V$
+עבורו
+$\brs{T}_{\mcal{B}}$
+אלכסונית עם ערכים אי־שליליים על האלכסון.
+\item קיים
+$S \in \End_\FF\prs{V}$
+אי־שלילי עבורו
+$T = S^2$.
+\item קיים
+$S \in \End_\FF\prs{V}$
+עבורו
+$S^* = S$
+וגם
+$T = S^2$.
+\item קיים
+$R \in \End_\FF\prs{V}$
+עבורו
+$T = R^* R$.
+\end{enumerate}
+\end{proposition}
+
+\begin{exercisechap}
+יהי
+$T \in \End_\FF\prs{V}$
+עבורו
+$T, -T$
+שניהם מוגדרים אי־שלילית.
+הוכיחו כי
+$T = 0$.
+\end{exercisechap}
+
+\begin{solution}
+לפי התנאים השקולים, הערכים העצמיים של
+$T, -T$
+כולם ממשיים אי־שליליים. לפי התנאים, גם קיים בסיס אורתונורמלי
+$\mcal{B}$
+עבורו
+\begin{align} \label{equation:positive-exercise-diagonalization}
+\brs{T}_{\mcal{B}} = \diag\prs{\lambda_1, \ldots, \lambda_n}
+\end{align}
+כאשר
+$\lambda_1, \ldots, \lambda_n \geq 0$.
+
+אז
+\begin{align*}
+\brs{-T}_{\mcal{B}} = \diag\prs{-\lambda_1, \ldots, -\lambda_n}
+\end{align*}
+וכיוון שהערכים העצמיים של
+$-T$
+הם אי־שליליים נקבל כי
+$-\lambda_j \geq 0$
+לכל
+$j \in [n]$
+ולכן
+$\lambda_j \leq 0$
+לכל
+$j \in [n]$.
+כיוון שהערכים העצמיים של
+$T$
+אי־שליליים נקבל גם
+$\lambda_j \geq 0$,
+ולכן
+$\lambda_j = 0$
+לכל
+$j \in [n]$.
+נציב זאת ב־%
+\eqref{equation:positive-exercise-diagonalization}
+ונקבל כי
+$T = 0$.
+\end{solution}
+
+\begin{exercisechap}
+תהי
+$A \in \Mat_n\prs{\RR}$
+מטריצה שכל מקדמיה
+$1$,
+ויהי
+$T = T_A$
+אופרטור הכפל משמאל ב־%
+$A$.
+האם
+$A$
+מוגדר אי־שלילית?
+\end{exercisechap}
+
+\begin{solution}
+נחשב לפי ההגדרה. יהי
+$v = \pmat{v_1 \\ \vdots \\ v_n} \in \RR^n$.
+מתקיים
+\begin{align*}
+\trs{T\prs{v}, v} &= \trs{Av, v}
+\\&= \trs{\sum_{j \in [n]} v_j A e_j, v}
+\\&= \trs{\sum_{j \in [n]} v_j \pmat{1 \\ \vdots \\ 1}, v}
+\\&= \sum_{j \in [n]} v_j \trs{\pmat{1 \\ \vdots \\ 1}, \sum_{k \in [n]} v_k e_k}
+\\&= \sum_{j \in [n]} \sum_{k \in [n]} v_j v_k \trs{\pmat{1 \\ \vdots \\ 1}, e_k}
+\\&= \sum_{j,k \in [n]} v_j v_k
+\\&= \prs{\sum_{\ell \in [n]} v_\ell}^2
+\\&\geq 0
+\end{align*}
+ובנוסף
+$T^* = T$
+כי
+\begin{align*}
+\text{.} \brs{T^*}_{\mcal{E}} = \brs{T}_{\mcal{E}}^* = A^t = A = \brs{T}_{\mcal{E}}
+\end{align*}
+\end{solution}
+
+\begin{exercisechap}
+יהי
+$V$
+מרחב מכפלה פנימית מרוכב סוף־מימדי
+עם בסיס אורתונורמלי
+\[ \text{.} \mcal{B} \coloneqq \prs{v_1, \ldots, v_n}\]
+יהי
+$T \in \End_\CC\prs{V}$
+עבורו
+$T^* = T$.
+
+הוכיחו או הפריכו את הטענה ש־%
+$T$
+אי־שלילי אם ורק אם
+\begin{align*}
+\text{.} \forall j \in [n]: \trs{T\prs{v_j}, v_j} \geq 0
+\end{align*}
+\end{exercisechap}
+
+\begin{solution}
+אם
+$T$
+אי־שלילי, מתקיים האי־שוויון לכל
+$j$
+כיוון שמתקיים
+$\trs{T\prs{v}, v} \geq 0$
+לכל
+$v \in V$.
+נותר לבדוק האם הגרירה בכיוון השני נכונה.
+
+יהי
+$v = \sum_{\j \in [n]} \alpha_j v_j \in V$.
+אז
+\begin{align*}
+\trs{T\prs{v}, v} &= \sum_{j,k \in [n]} \alpha_j \bar{\alpha}_k \trs{T\prs{v_j}, v_k}
+\end{align*}
+קשה להמשיך מכאן, כיוון שבמכפלה הפנימית מופיעים גם
+$v_j$
+וגם
+$v_k$,
+לכן ננסה להפריך את הטענה.
+
+תהי
+$A \in \Mat_2\prs{\CC}$
+ונסתכל על
+$T = T_A$.
+לפי ההנחה,
+$\trs{A e_j, e_j} \geq 0$.
+אבל, זה בדיוק
+$A_{j,j}$,
+כיוון שהוקטור
+$A e_j$
+הוא העמודה ה־%
+$j$
+של
+$A$.
+לכן לכל
+$A$
+סימטרית שאיברי האלכסון שלה חיוביים,
+$T$
+מקיים את תנאי השאלה.
+ידוע כי
+$T_{I_2}$
+מוגדרת אי־שלילית, וראינו בתרגיל קודם כי גם
+$T_A$
+עבור
+$A = \pmat{1 & 1 \\ 1 & 1}$
+מוגדרת אי־שלילית. נסתכל אם כן על
+$A = \pmat{1 & 2 \\ 2 & 1}$.
+אז
+\begin{align*}
+\det\prs{A} = 1 - 2^2 = -3 < 0
+\end{align*}
+ולכן לא יתכן שכל הערכים העצמיים של
+$A$
+אי־שליליים. לפי התנאים השקולים נקבל כי
+$T$
+אינו מוגדר אי־שלילית.
+\end{solution}
+
+\begin{exercisechap}
+יהיו
+$V$
+מרחב מכפלה פנימית סוף־מימדי ו־%
+$S,T \in \End_\FF\prs{V}$
+אי־שליליים. הוכיחו או הפריכו את הטענות הבאות.
+
+\begin{enumerate}
+\item $S + T$
+אי־שלילי.
+\item $S \circ T$
+אי־שלילי.
+\end{enumerate}
+\end{exercisechap}
+
+\begin{solution}
+\begin{enumerate}
+\item ננסה להראות זאת לפי ההגדרה.
+\begin{align*}
+\forall v \in V: \trs{\prs{S+T}\prs{v}, v} &=
+\trs{S\prs{v}, v} + \trs{T\prs{v}, v} \geq 0
+\end{align*}
+כיוון שכל אחד מהגורמים אי־שלילי. בנוסף
+\begin{align*}
+\prs{S+T}^* = S^* + T^* = S + T
+\end{align*}
+ולכן
+$S+T$
+מוגדר אי־שלילית לפי ההגדרה.
+
+\item ננסה להראות זאת לפי ההגדרה.
+מתקיים
+\begin{align*}
+\prs{ST}^* = T^* S^* = TS
+\end{align*}
+וזה לא בהכרח שווה
+$ST$.
+
+תהיינה
+\begin{align*}
+A &= \pmat{1 & 0 \\ 0 & 0} \\
+B &= \pmat{1 & 1 \\ 1 & 1}
+\end{align*}
+מטריצות ב־%
+$\Mat_2\prs{\CC}$.
+אז
+$T_A, T_B$
+מוגדרים אי־שלילית כי
+$T_A$
+לכסין אורתוגונלית עם ערכים עצמיים אי־שליליים, וכי
+$T_B$
+מוגדר אי־שלילית מתרגיל קודם.
+מתקיים
+\begin{align*}
+AB &= \pmat{1 & 1 \\ 0 & 0}
+\end{align*}
+וזאת אינה הרמיטית. לכן
+$T_{AB} = T_A \circ T_B$
+אינו הרמיטי ולכן אינו מוגדר אי־שלילית.
+\end{enumerate}
+\end{solution}
+
+\begin{exercisechap}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי, יהי
+$T \in \End_\FF\prs{V}$
+מוגדר חיובית ויהי
+$S \in \End_\FF\prs{V}$
+מוגדר אי־שלילית.
+הוכיחו כי
+$S+T$
+הפיך.
+\end{exercisechap}
+
+\begin{solution}
+יהי
+$v \in V \setminus \set{0}$.
+אז
+\begin{align*}
+\trs{\prs{S+T}\prs{v}, v} = \underbrace{\trs{S\prs{v}, v}}_{\geq 0} + \underbrace{\trs{T\prs{v, v}}}_{>0} > 0
+\end{align*}
+ולכן
+$\prs{S+T}\prs{v} \neq 0$
+כלומר
+$v \notin \ker\prs{S+T}$.
+לכן
+$\ker\prs{S+T} = \set{0}$
+ולכן
+$S+T$
+הפיך.
+\end{solution}
+
+\section{איזומטריות}
+
+כאשר על
+$X$
+יש העתקה
+\begin{align*}
+F \colon X^{\times n} \to Y
+\end{align*}
+הגיוני לחשוב על העתקות
+\begin{align*}
+G \colon X \to X
+\end{align*}
+עבורן
+\begin{align*}
+\text{.} \forall x_1, \ldots, x_n \in X: F\prs{G\prs{x_1}, \ldots, G\prs{x_n}} = F\prs{x_1, \ldots, x_n}
+\end{align*}
+כאשר
+$X = V$
+הוא מרחב וקטורי, ו־%
+$F$
+מכפלה פנימית על
+$V$
+העתקות אלו
+$G=T$
+הן אלו עבורן
+\[\text{,} \forall v_1, v_2 \in V: \trs{T\prs{v_1}, T\prs{v_2}} = \trs{v_1, v_2}\]
+ונגיד שהעתקות כאלו
+\emph{שומרות על המכפלה הפנימית}.
+כאשר
+$v = v_1 = v_2$
+נקבל כי
+\begin{align*}
+\norm{T\prs{v}}^2 = \trs{T\prs{v}, T\prs{v}} = \trs{v, v} = \norm{v}^2
+\end{align*}
+ולכן
+$T$
+גם
+\emph{שומרת על הנורמה}.
+בנוסף, לכל
+$u,v \in V$
+מתקיים באותו האופן
+$\norm{T\prs{u-v}}^2 = \norm{u-v}^2$
+ולכן
+$T$
+גם
+\emph{שומרת על מרחקים}.
+במתמטיקה, העתקה השומרת על מרחקים נקראת
+\emph{איזומטריה}.
+
+\begin{definition}[איזומטריה (לינארית)]
+יהיו
+$V, W$
+מרחבי מכפלה פנימית (או מרחבים נורמיים, כלומר מרחבים וקטוריים עם נורמות) ויהי
+$T \in \Hom_\FF\prs{V,W}$.
+נגיד כי
+$T$
+\emph{איזומטריה}
+אם
+$\norm{T\prs{v}}_W = \norm{v}_V$
+לכל
+$v \in V$.
+\end{definition}
+
+טענה שראיתן בהרצאה אומרת בין השאר שאיזומטריה לינארית אכן שומרת על המכפלה הפנימית.
+
+\begin{proposition}
+יהיו
+$V, W$
+מרחבי מכפלה פנימית עם בסיסים אורתונורמליים
+\[\mcal{B} \coloneqq \prs{v_1, \ldots, v_n}, \mcal{C} \coloneqq \prs{w_1, \ldots, w_m}\]
+בהתאמה,
+ויהי
+$T \in \Hom_\FF\prs{V,W}$.
+התנאים הבאים שקולים.
+
+\begin{enumerate}
+\item $T$
+איזומטריה.
+\item $T^* T = \id_V$.
+\item $\trs{T\prs{u}, T\prs{v}} = \trs{u,v}$
+לכל
+$u,v \in V$.
+\item $\prs{T \prs{v_1}, \ldots, T\prs{v_n}}$
+אורתונורמלית ב־%
+$W$.
+\item עמודות המטריצה
+$\brs{T}_{\mcal{B}, \mcal{C}}$
+הן קבוצה אורתונורמלית ב־%
+$\FF^m$
+לפי המכפלה הפנימית הסטנדרטית.
+\end{enumerate}
+\end{proposition}
+
+\begin{exercisechap}
+יהיו
+$V,W$
+מרחבי מכפלה פנימית מעל שדה
+$\mbb{F}$
+ותהי
+$T \in \Hom_\FF\prs{V,W}$
+איזומטריה.
+יהי
+$\mcal{B} = \prs{v_1, \ldots, v_n}$
+בסיס אורתונורמלי של
+$V$.
+אז
+$T\prs{\mcal{B}} \coloneqq \trs{T\prs{v_1}, \ldots, T\prs{v_n}}$
+הינו בסיס אורתונורמלי של
+$W$.
+\end{exercisechap}
+
+\begin{solution}
+לכל
+$i,j \in \brs{n}$
+מתקיים
+\begin{align*}
+\trs{T\prs{v_i}, T\prs{v_j}} &= \trs{v_i, v_j} = \delta_{i,j}
+\end{align*}
+ולכן הבסיס
+$\prs{T\prs{v_1}, \ldots, T\prs{v_n}}$
+גם הוא אורתונורמלי.
+\end{solution}
+
+\begin{definition}[מרחבי מכפלה פנימית איזומטריים]
+יהיו
+$V,W$
+מרחבי מכפלה פנימית מעל שדה
+$\mbb{F}$.
+נגיד כי
+$V,W$
+\emph{איזומטריים}
+אם קיימת איזומטריה
+$T \in \Hom_\FF\prs{V,W}$.
+\end{definition}
+
+\begin{exercisechap}
+יהיו
+$V,W$
+מרחבי מכפלה פנימית מעל שדה
+$\FF$.
+
+הראו כי
+$V,W$
+איזומטריים אם ורק אם
+$\dim_\FF\prs{V} = \dim_\FF\prs{W}$.
+\end{exercisechap}
+
+\begin{solution}
+נניח כי
+$V,W$
+איזומטריים, ולכן קיימת איזומטריה
+$T \in \Hom_\FF\prs{V,W}$.
+אך מהטענה, איזומטריה היא בפרט הפיכה, ולכן
+$V,W$
+איזומורפיים ולכן בעלי אותו מימד.
+
+מצד שני, נניח כי
+$\dim_\FF\prs{V} = \dim_\FF\prs{W}$.
+לפי גרם־שמידט, קיימים בסיסים אורתונורמליים
+$\mcal{B},\mcal{C}$
+של
+$V,W$
+בהתאמה. נסמן
+\begin{align*}
+\mcal{B} &= \prs{v_1, \ldots, v_n} \\
+\text{,} \mcal{C} &= \prs{w_1, \ldots, w_n}
+\end{align*}
+ונגדיר
+$T \in \Hom_\FF\prs{V,W}$
+על ידי
+\begin{align*}
+\text{.} T\prs{v_i} = w_i
+\end{align*}
+אז
+$T$
+שולחת בסיס אורתונורמלי
+$\mcal{B}$
+לבסיס אורתונורמלי
+$\mcal{C}$,
+ולפי התרגיל הקודם נקבל כי היא איזומטריה.
+\end{solution}
+
+כעת נעבור לדבר על איזומטריות ממרחב וקטורי לעצמו. לפי התנאים השקולים אלו מקיימות
+$T^* T = \id_V$
+ולכן
+$T^* = T^{-1}$.
+קראנו לאופרטורים כאלו
+\emph{אורתוגונליים (אוניטריים)}
+והראנו תנאים שקולים עבורם.
+
+\begin{proposition}
+יהי
+$V$
+מרחב מכפלה פנימית מעל
+$\FF$
+עם בסיס אורתונורמלי
+$\mcal{B} \coloneqq \prs{v_1, \ldots, v_n}$,
+ויהי
+$T \in \End_\FF\prs{V}$.
+התנאים הבאים שקולים.
+\begin{enumerate}
+\item $T$
+אורתוגונלי (אוניטרי).
+\item $T$ איזומטריה.
+\item $\prs{T\prs{v_1}, \ldots, T\prs{v_n}}$
+בסיס אורתונורמלי של
+$V$.
+\item עמודות המטריצה
+$\brs{T}_{\mcal{B}}$
+הן בסיס אורתונורמלי של
+$\FF^n$
+לפי המכפלה הפנימית הסטנדרטית.
+\item $T^*$
+אורתוגונלי (אוניטרי).
+\end{enumerate}
+\end{proposition}
+
+\begin{definition}[מטריצה אורתוגנלית (אוניטרית)]
+מטריצה
+$A \in \Mat_n\prs{\FF}$
+נקראת
+\emph{אורתוגונלית (אוניטרית)}
+אם
+$A$
+הפיכה וגם
+$A^* = A^{-1}$.
+\end{definition}
+
+\begin{remark}
+מהטענה נקבל כי
+$A$
+אורתוגונלית (אוניטרית) אם ורק אם עמודותיה הן בסיס אורתונורמלי.
+\end{remark}
+
+\begin{exercisechap}
+יהי
+$V = \mbb{R}^2$
+ויהי
+\begin{align*}
+    R \colon V &\to V \\
+    \pmat{x \\ y} &\mapsto \pmat{x \\ -y}
+\end{align*}
+שיקוף דרך ציר ה־%
+$x$.
+
+הראו כי
+$R$
+איזומטריה.
+\end{exercisechap}
+
+\begin{solution}
+מתקיים
+$\brs{R}_E = \pmat{1 & 0 \\ 0 & -1}$
+וזאת מטריצה שעמודותיה מהוות בסיס אורתונורמלי של
+$V$.
+לכן
+$R$
+שולח בסיס אורתונורמלי (הסטנדרטי) לבסיס אורתונורמלי, ולכן הינו איזומטריה.
+\end{solution}
+
+\begin{exercisechap}
+תהי
+\begin{align*}
+A_\theta \coloneqq \pmat{\cos\prs{\theta} & -\sin\prs{\theta} \\ \sin\prs{\theta} & \cos\prs{\theta}} \in \Mat_2\prs{\RR}
+\end{align*}
+ויהי
+$\rho_\theta = T_{A_\theta}$
+אופרטור הכפל משמאל ב־%
+$A_\theta$.
+
+הראו כי
+$\rho_\theta$
+איזומטריה.
+\end{exercisechap}
+
+\begin{solution}
+מתקיים כי
+$\rho_\theta\prs{e_1}, \rho_\theta\prs{e_2}$
+הן עמודות
+$A_\theta$,
+שהינן בסיס אורתונורמלי של
+$\RR^2$.
+לכן,
+$\mcal{E} = \prs{e_1, e_2}$
+בסיס אורתונורמלי של
+$\RR^2$
+עבורו
+$\prs{\rho_\theta\prs{e_1}, \rho_\theta\prs{e_2}}$
+אורתונורמלי, ולפי הטענה זה שקול לכך ש־%
+$\rho_\theta$
+איזומטריה.
+\end{solution}
+
+\begin{exercisechap}
+הראו כי כל איזומטריה של
+$\mbb{R}^2$
+היא מהצורה
+$\rho_\theta$
+או
+$\rho_\theta R$
+עבור
+$\theta \in \mbb{R}$.
+\end{exercisechap}
+
+\begin{solution}
+תהי
+$T \in \End_{\mbb{R}}\prs{\mbb{R}^2}$
+איזומטריה.
+מהתנאים השקולים, הבסיס
+$\prs{T\prs{e_1}, T\prs{e_2}}$
+הינו אורתונורמלי.
+בפרט,
+$v \coloneqq T\prs{e_1}$
+הינו מנורמה
+$1$.
+
+נראה שניתן לכתוב
+$v = \pmat{\cos\theta \\ \sin\theta}$.
+נכתוב
+$v = \pmat{v_1, v_2}$
+ונקבל כי
+$v_1^2 + v_2^2 = 1$.
+בפרט,
+$v_1 \in \brs{-1,1}$
+ולכן יש
+$\theta \in \mbb{R}$
+עבורה
+$v_1 = \cos\theta$.
+נקבל כי
+$v_2^2 = 1 - \prs{\cos \theta}^2 = \prs{\sin \theta}^2$
+ולכן
+$v_2 \in \set{\pm \sin \theta}$.
+אם
+$v_2 = \sin\theta$,
+סיימנו.
+אחרת, ניתן לכתוב
+\begin{align*}
+    v_1 &= \cos\prs{-\theta} \\
+    v_2 &= \sin\prs{-\theta}
+\end{align*}
+ואז הזווית המתאימה היא
+$-\theta$.
+
+נקבל כי
+$v = \rho_\theta\prs{e_1}$
+ולכן
+\[\text{.} \rho_{-\theta}\prs{v} = \rho_{-\theta} \circ T \prs{e_1} = e_1\]
+הרכבת איזומטריות הינה איזומטריה, ולכן נקבל כי
+$\rho_{-\theta} \circ T$
+היא איזומטריה שמקבעת את
+$e_1$.
+מהתנאים השקולים, היא מעבירה בסיס אורתונורמלי לבסיס אורתונורמלי, לכן
+$\prs{e_1, u} \coloneqq \prs{e_1, \rho_{-\theta} \circ T\prs{e_2}}$
+אורתונורמלי.
+אבל אז
+$u \in \set{\pm e_2}$
+כי
+$u \in \set{e_1}^\perp = \Span\prs{e_2}$
+מנורמה
+$1$.
+אם
+$u = e_2$
+נקבל כי
+$\rho_{-\theta} \circ T = \id_{\mbb{R}^2}$
+כלומר
+$T = \rho_{\theta}$.
+אחרת,
+$\rho_{-\theta} \circ T = R$
+ואז
+$T = \rho_{\theta} \circ R$.
+\end{solution}
+
+\section{ערכים עצמיים מינימליים ומקסימיליים}
+
+יהי
+$V$
+מרחב מכפלה פנימית ממימד
+$n$
+מעל
+$\FF$
+ויהי
+$T \in \End_\FF\prs{V}$
+עבורו
+$T^* = T$.
+דיברנו בהקשר של אופרטורים מוגדרים חיובית על המכפלה
+$\trs{T\prs{v}, v}$.
+עכשיו נרצה לדבר על ערכים מינימליים או מקסימליים של מכפלה זאת על וקטורים מנורמה
+$1$.
+אם
+$v \in V \setminus \set{0}$,
+נסמן
+$\hat{v} = \frac{v}{\norm{v}}$
+שזה וקטור מאורך
+$1$,
+ואז
+\begin{align*}
+\text{.} \trs{T\prs{\hat{v}}, \hat{v}} = \trs{T\prs{\frac{v}{\norm{v}}}, \frac{v}{\norm{v}}} = \frac{\trs{T\prs{v}, v}}{\norm{v}^2}
+\end{align*}
+
+\begin{definition}[מנת ריילי]
+עבור
+$T \in \End_\FF\prs{V}$
+עם
+$T^* = T$,
+\emph{מנת ריילי
+\textenglish{(Rayleigh quotient)}}
+של
+$T$
+היא
+\begin{align*}
+\text{.} R_T\prs{v} = \frac{\trs{T\prs{v}, v}}{\norm{v}^2}
+\end{align*}
+\end{definition}
+
+\begin{exercisechap}
+יהי
+$V$
+מרחב מכפלה פנימית ממימד
+$n$
+מעל
+$\FF$
+ויהי
+$T \in \End_\FF\prs{V}$
+עבורו
+$T^* = T$
+ועם ערכים עצמיים
+$\lambda_1, \leq \lambda_2 \leq \cdots \leq \lambda_n$.
+הוכיחו כי
+\begin{align*}
+\text{.} \lambda_1 = \min_{v \in V \setminus \set{0}} R_T\prs{v}
+\end{align*}
+\end{exercisechap}
+
+\begin{solution}
+$T^* = T$
+ולכן לפי פירוק ספקטרלי קיים בסיס אורתונרמלי
+$\mcal{B} \coloneqq \prs{v_1, \ldots, v_n}$
+עבורו
+\begin{align*}
+\text{.} \brs{T}_{\mcal{B}} = \diag\prs{\lambda_1,\ ldots, \lambda_n}
+\end{align*}
+
+מתקיים
+\begin{align*}
+R_T\prs{v_1} = \trs{T\prs{v_1}, v_1} = \lambda_1 \trs{v_1, v_1} = \lambda_1
+\end{align*}
+ולכן
+\[\text{.} \lambda_1 \geq \min_{v \in V \setminus \set{0}} R_T\prs{v}\]
+נראה כי לכל
+$v \in V \setminus \set{0}$
+מתקיים
+$R_T\prs{v} \geq \lambda_1$
+ונקבל מכך גם
+\begin{align*}
+\lambda_1 \leq \min_{v \in V \setminus \set{0}} R_T\prs{v}
+\end{align*}
+ולכן את הנדרש.
+
+יהי
+$v \in V \setminus \set{0}$
+ונכתוב
+$v = \sum_{j \in [n]} \alpha_j v_j$
+עבור
+$\alpha_j \in \FF$.
+אז
+\begin{align*}
+\trs{T\prs{v}, v} &= \trs{\sum_{j \in [n]} \alpha_j \lambda_j v_j, \sum_{k \in [n]} \alpha_j v_j}
+\\&= \sum_{j \in [n]} \lambda_j \alpha_j \bar{\alpha}_j
+\\&= \sum_{j \in [n]} \lambda_j \abs{\alpha_j}^2
+\\&\geq
+\sum_{j \in [n]} \lambda_1 \abs{\alpha_j}^2
+\\&= \lambda_1 \sum_{j \in [n]} \abs{\alpha_j}^2
+\\&= \lambda_1 \norm{v}^2
+\end{align*}
+ולכן
+\begin{align*}
+\text{,} R_T\prs{v} = \frac{\trs{T\prs{v}, v}}{\norm{v}^2} \geq \lambda_1
+\end{align*}
+כנדרש.
+\end{solution}
+
+\begin{exercisechap}
+תהי
+$A \in \Mat_n\prs{\CC}$
+הרמיטית ותהי
+$B \in \Mat_m\prs{\CC}$
+\emph{תת־מטריצה ראשית}
+של
+$A$,
+כלומר מטריצה מהצורה
+\begin{align*}
+\prs{A_{i,j}}_{i,j \in I}
+\end{align*}
+עבור
+$I \subseteq \brs{n}$.
+זאת מטריצה המתקבלת מ־%
+$A$
+על ידי התעלמות משורות ועמודות בעלות אותם אינדקסים.
+
+הוכיחו כי
+$B$
+גם היא הרמיטית וכי
+\[\lambda_{\mathrm{min}}\prs{A} \leq \lambda_{\mathrm{min}}\prs{B}\]
+כאשר
+$\lambda_{\mathrm{min}}\prs{X}$
+הוא הערך העצמי המינימלי של
+$X$,
+לכל מטריצה
+$X$.
+
+\textbf{רמז:}
+הביאו קודם את
+$R_B$
+באמצעות
+$R_A$.
+\end{exercisechap}
+
+\begin{solution}
+ראשית,
+$B$
+הרמיטית כי לכל
+$i,j \in [n]$
+מתקיים
+$\bar{A}_{j,i} = A_{i,j}$
+ובפרט גם לכל
+$i,j \in I$.
+
+נסמן
+$I \coloneqq \set{i_1, \ldots, i_m} \subseteq \brs{n}$
+ונגדיר
+$\iota \colon \CC^m \to \CC^n$
+על ידי
+\begin{align*}
+\text{,} \prs{\iota\prs{\pmat{w_1 \\ \vdots \\ w_m}}}_k = \fcases{w_j & k = i_j \\ 0 & k \notin I}
+\end{align*}
+כלומר, הוקטור
+$\iota\prs{w}$
+מתקבל מ־%
+$w$
+על ידי הוספת אפסים כך שיתקבל וקטור
+$v \in \CC^n$
+שמקדמיו שווים לאפס באינדקסים מחוץ ל־%
+$I$,
+וכך שיתקבל הוקטור
+$w$
+אם נמחק את שורות אלו.
+
+אז לכל
+$w \in \CC^m \setminus \set{0}$
+מתקיים
+\begin{align*}
+\norm{w}^2 = \trs{w, w} = \sum_{j \in \brs{m}} \abs{w_j}^2 = \sum_{j \in [m]} \abs{\iota\prs{w}_{i_j}}^2 = \sum_{k \in \brs{n}} \abs{\iota\prs{w}_k}^2 = \trs{\iota\prs{w}, \iota\prs{w}} = \norm{\iota\prs{w}}^2
+\end{align*}
+כלומר
+$\iota$
+איזומטריה. לפי כפל מטריצות,
+\begin{align*}
+\trs{Bw, w}_{\CC^m} &= \sum_{j \in \brs{m}} \prs{Bw}_j \bar{w}_j
+\\&=
+\sum_{j,k \in \brs{m}} A_{i_j, i_k} w_k \bar{w}_j
+\\&=
+\sum_{j,k \in \brs{m}} A_{i_j, i_k} \iota\prs{w}_{i_k} \overline{\iota\prs{w}}_{i_j}
+\\&=
+\sum_{j,k \in \brs{n}} A_{j,k} \iota\prs{w}_k \overline{\iota\prs{w}}_j
+\\&=
+\sum_{j,k \in \brs{n}} \prs{A \iota\prs{w}}_j \overline{\iota\prs{w_j}}
+\\&=
+\trs{A \iota\prs{w}, \iota\prs{w}}_{\CC^n}
+\end{align*}
+ולכן משני השוויונים נקבל כי
+\begin{align*}
+\text{.} R_B\prs{w} = \frac{\trs{B w, w}_{\CC^m}}{\norm{w}^2} = \frac{\trs{Av, v}_{\CC^n}}{\norm{v}^2} = R_A\prs{v}
+\end{align*}
+
+מהטענה נקבל כי
+\[\lambda_{\mrm{min}}\prs{A} \leq R_A\prs{\iota\prs{w}} = R_B\prs{w}\]
+לכל
+$w \in \CC^m \setminus \set{0}$.
+לכן
+\[\text{,} \lambda_{\mrm{min}}\prs{A} \leq \min_{w \in \CC^m \setminus \set{0}} R_B\prs{w} = \lambda_{\mrm{min}}\prs{B}\]
+כנדרש.
+\end{solution}
+
+\begin{exercisechap}
+הוכיחו כי עבור
+$T$
+עם
+$T^* = T$
+הערך העצמי הגדול ביותר של
+$T$
+הוא
+\begin{align*}
+\text{.} \lambda_{\mrm{max}}\prs{T} = \max_{v \in V \setminus \set{0}} R_T\prs{v}
+\end{align*}
+\end{exercisechap}
+
+\begin{solution}
+מתקיים
+\begin{align*}
+\text{.} \lambda_{\mrm{max}}\prs{T} = - \lambda_{\mrm{min}}\prs{-T} = -\min_{v \in V \setminus \set{0}} R_{-T}\prs{v} = -\min_{v \in V \setminus \set{0}} \prs{- R_T\prs{v}} = \max_{v \in V \setminus \set{0}} R_T\prs{v}
+\end{align*}
+\end{solution}
+
+\begin{exercisechap}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי ויהיו
+$T,S \in \End_{\FF}\prs{V}$.
+הוכיחו כי
+\begin{align*}
+\text{.} \lambda_{\mrm{max}}\prs{S+T} \leq \lambda_{\mrm{max}}\prs{S} + \lambda_{\mrm{max}}\prs{T}
+\end{align*}
+\end{exercisechap}
+
+\begin{solution}
+לכל
+$v \in V \setminus \set{0}$
+מתקיים
+\begin{align*}
+\text{.} R_{S+T}\prs{v} = \frac{\trs{\prs{S+T}\prs{v}, v}}{\norm{v}^2} = \frac{\trs{S\prs{v}, v}}{\norm{v}^2} + \frac{\trs{T\prs{v}, v}}{\norm{v}^2} = R_S\prs{v} + R_T\prs{v} \leq \lambda_{\max}\prs{S} + \lambda_{\max}\prs{T}
+\end{align*}
+לכן
+\begin{align*}
+\text{,} \lambda_{\max}\prs{S+T} = \max_{v \in V \setminus \set{0}} R_{S+T}\prs{v} \leq \lambda_{\max}\prs{S} + \lambda_{\max}\prs{T}
+\end{align*}
+כנדרש.
+\end{solution}
+
 \part{צורת ז'ורדן}
 
 \part{אלגברה מולטילינארית}

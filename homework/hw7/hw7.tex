@@ -1,0 +1,261 @@
+\documentclass[a4paper,10pt,twoside,openany]{article}
+
+\usepackage[lang=hebrew]{maths}
+\usepackage{hebrewdoc}
+\usepackage{stylish}
+\usepackage{lipsum}
+\let\bs\blacksquare
+
+\setlength{\parindent}{0pt}
+
+%%%%%%%%%%%%
+% Styling %
+%%%%%%%%%%%%
+
+\usepackage{enumitem}
+
+%%%%%%%%%%%%%
+% Counters  %
+%%%%%%%%%%%%%
+
+\setcounter{section}{1}     
+            
+%BIBLIOGRAPHY
+\usepackage[
+backend=biber,
+style=alphabetic,
+]{biblatex}
+\addbibresource{bibliography.bib} %Imports bibliography file
+
+%%%%%%%%%%
+% Title  %
+%%%%%%%%%%
+\title{
+אלגברה ב' - גיליון תרגילי בית 7 \\
+אופרטורים חיוביים, איזומטריות, וערכים עצמיים של אופרטורים צמודים לעצמם והרמיטיים
+\\
+\vspace{1cm}
+\large{תאריך הגשה: 30.12.2026}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\vspace{-15pt}
+
+\begin{exercise}
+יהיו
+$V,W$
+מרחבי מכפלה פנימית סוף־מימדיים מעל אותו שדה
+$\FF$,
+ותהי
+$T \in \Hom_\FF\prs{V,W}$.
+נגיד כי
+$T$
+שומרת על אורתוגונליות כאשר
+$T\prs{u} \perp T\prs{v}$
+אם
+$u \perp v$.
+
+הוכיחו כי
+$T$
+שומרת על אורתוגונליות אם ורק אם
+קיימים איזומטריה
+$S \in \Hom_\FF\prs{V,W}$
+וסקלר
+$\alpha \in \FF \setminus \set{0}$
+עבורם
+$T = \alpha S$.
+\end{exercise}
+
+\begin{exercise}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי מעל
+$\RR$
+ותהי
+$P \in \End_\RR\prs{V}$
+הטלה אורתוגונלית. הראו כי אם
+$P$
+אורתוגונלית אז
+$P = \id_V$.
+\end{exercise}
+
+\begin{exercise}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי מעל
+$\CC$
+ויהי
+$T \in \End_\CC\prs{V}$.
+הוכיחו כי התנאים הבאים שקולים.
+
+\begin{enumerate}
+\item $T$
+אוניטרי והרמיטי.
+
+\item קיימת הטלה אורתוגונלית
+$P \in \End_\CC\prs{V}$
+עבורה
+$T = 2 P - \id_V$.
+
+\item קיים
+$U \leq V$
+כך שלכל
+$u \in U$
+מתקיים
+$T\prs{u} = u$
+ולכל
+$w \in U^\perp$
+מתקיים
+$T\prs{w} = -w$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+\textbf{שיקוף}
+ב־%
+$\RR^n$
+הוא אופרטור
+$T$
+כך שקיים
+$v \in \RR^n \setminus \set{0}$
+עבורו
+$T\prs{v} = -v$
+וגם
+$T\prs{w} = w$
+לכל
+$w \in \Span\prs{v}^\perp$.
+נסמנו
+$R_v$
+ונסמן גם
+$R \coloneqq R_{e_1}$.
+
+\begin{enumerate}
+\item תהי
+$\theta \in \RR$,
+תהי
+\begin{align*}
+A_\theta \coloneqq \pmat{\cos\prs{\theta} & -\sin\prs{\theta} \\ \sin\prs{\theta} & \cos\prs{\theta}}
+\end{align*}
+ויהי
+$\rho_\theta \coloneqq T_{A_\theta}$
+אופרטור הכפל משמאל ב־%
+$A_\theta$.
+
+מיצאו
+$v \in \RR^2$
+עבורו
+$\rho_\theta = R_v \circ R$
+והסיקו כי כל אופרטור אורתוגונלי על
+$\RR^2$
+הוא הרכבה של לכל היותר שני שיקופים.
+
+\item
+יהי
+$T \in \End_\RR\prs{\RR^3}$
+אורתוגונלי. הראו שקיים בסיס אורתונורמלי
+$\mcal{B}$
+של
+$\RR^3$,
+שקיימת
+$\lambda \in \set{\pm 1}$
+ושקיימת
+$O \in \Mat_2\prs{\RR}$
+אורתוגונלית עבורם מתקיים
+\begin{align*}
+\text{.} \brs{T}_{\mcal{B}} = \pmat{\lambda & 0_{1 \times 2} \\ 0_{2 \times 1} & O}
+\end{align*}
+\item הוכיחו כי כל אופרטור אורתוגונלי
+$T \in \End_\RR\prs{\RR^3}$
+הוא הרכבה של לכל היותר
+$3$
+שיקופים.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+יהי
+$V$
+מרחב מכפלה פנימית ממימד
+$n$
+ויהי
+$T \in \End_\FF\prs{V}$
+עבורו
+$T^* = T$
+ועם ערכים עצמיים
+$\lambda_1 \geq \ldots \geq \lambda_n$.
+
+\begin{enumerate}
+\item (אי־שוויון פואנקרה)
+יהי
+$U \leq V$
+תת־מרחב ממימד
+$k \in \brs{n}$.
+הוכיחו שקיים וקטור יחידה
+$u \in U$
+(כלומר וקטור מנורמה 1) עבורו
+\begin{align*}
+\trs{T\prs{u}, u} \leq \lambda_k
+\end{align*}
+ווקטור יחידה
+$u' \in U$
+עבורו
+\begin{align*}
+\text{.} \trs{T\prs{u'}, u'} \geq \lambda_{n-k+1}
+\end{align*}
+
+\item (עקרון ה־%
+\textenglish{min-max}
+של
+\textenglish{Courant-Fischer-Weyl})
+הוכיחו בעזרת אי־שוויון פואנקרה כי
+\begin{align}
+\forall k \in \brs{n} : \lambda_k &= \max_{\substack{U \leq V \\ \dim\prs{U} = k}} \min_{u \in U \setminus \set{0}} R_T\prs{u} \\
+\text{.} \forall k \in [n]: \lambda_k &= \min_{\substack{U \leq V \\ \dim\prs{U} = n - k +1}} \max_{u \in U \setminus \set{0}} R_T\prs{u}
+\end{align}
+\item תהי
+$A \in \Mat_n\prs{\RR}$
+סימטרית ונגדיר
+\begin{align*}
+q \colon \RR^n &\to \RR \\
+\text{.} \hphantom{laa} v &\mapsto v^t A v
+\end{align*}
+יהיו
+$\lambda_1 \geq \lambda_2 \geq \ldots \geq \lambda_n$
+הערכים העצמיים של
+$A$
+כולל ריבויים.
+הוכיחו כי
+$\lambda_k > 0$
+אם ורק אם קיים
+$U \leq \RR^n$
+ממימד
+$k$
+כך שמתקיים
+$q\prs{u} > 0$
+לכל
+$u \in U \setminus \set{0}$.
+
+\item תהי
+$A$
+כמו מקודם ותהי
+$P \in \Mat_n\prs{\RR}$
+הפיכה. נסמן ב־%
+$n_+\prs{X}$
+את סכום הריבויים האלגבריים של הערכים העצמיים החיוביים של מטריצה
+$X$
+וב־%
+$n_-\prs{X}$
+את סכום הריבויים האלגבריים של הערכים העצמיים השליליים שלה.
+
+הוכיחו כי
+\begin{align*}
+n_+\prs{P^T A P} &= n_+\prs{A} \\
+\text{.} n_-\prs{P^T A P} &= n_-\prs{A}
+\end{align*}
+\end{enumerate}
+\end{exercise}
+
+\end{document}

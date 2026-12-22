@@ -1,0 +1,10 @@
+1. Show that with T positive, for every W of dim rank(T) there's R : V -> W with T = R^* R, similarly to 7.38.
+2. Do exercises on positive operators.
+3. Exercises on isometries and orthogonal maps in R^2.
+4. Exercises on variational characterization of eigenvalues.
+
+HW:
+1. Positive operators.
+2. Isometries on R^3.
+3. Variational characterization.
+4. A positive definite iff u^T A v is inner product.
