@@ -32,7 +32,7 @@ style=alphabetic,
 %%%%%%%%%%
 \title{
 אלגברה ב' - גיליון תרגילי בית 7 \\
-אופרטורים חיוביים ואיזומטריות
+אופרטורים מוגדרים אי־שלילית ואיזומטריות
 \\
 \vspace{1cm}
 \large{תאריך הגשה: 30.12.2026}
@@ -45,12 +45,44 @@ style=alphabetic,
 \vspace{-15pt}
 
 \begin{exercise}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי ויהי
+$T \in \End\prs{V}$
+מוגדר אי־שלילית. יהיו
+$v,w \in V$
+עבורם
+$Tv = w$
+וגם
+$Tw = v$.
+הוכיחו כי
+$v=w$.
+\end{exercise}
+
+\begin{exercise}
+יהי
+$V$
+מרחב מכפלה פנימית מרוכב סוף־מימדי ויהי
+$T \in \End_\CC\prs{V}$
+הרמיטי.
+הוכיחו כי קיימים
+$A,B \in \End_\CC\prs{V}$
+מוגדרים אי־שלילית עבורם
+\begin{align*}
+T &= A - B \\
+T^* T &= \prs{A + B}^2 \\
+\text{.} AB &= BA = 0
+\end{align*}
+
+\end{exercise}
+
+\begin{exercise}
 יהיו
 $V,W$
 מרחבי מכפלה פנימית סוף־מימדיים מעל אותו שדה
 $\FF$,
 ותהי
-$T \in \Hom_\FF\prs{V,W}$.
+$T \in \Hom_\FF\prs{V,W} \setminus$.
 נגיד כי
 $T$
 שומרת על אורתוגונליות כאשר
@@ -59,7 +91,7 @@ $T\prs{u} \perp T\prs{v}$
 $u \perp v$.
 
 הוכיחו כי
-$T$
+$T \neq 0$
 שומרת על אורתוגונליות אם ורק אם
 קיימים איזומטריה
 $S \in \Hom_\FF\prs{V,W}$

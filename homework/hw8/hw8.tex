@@ -35,14 +35,14 @@ style=alphabetic,
 ערכים עצמיים של אופרטורים צמודים לעצמם והרמיטיים, ופירוק לערכים סינגולריים
 \\
 \vspace{1cm}
-\large{תאריך הגשה: 37.12.2026}
+\large{תאריך הגשה: 6.1.2027}
 }
 \date{}
 
 \begin{document}
 \maketitle
 
-\vspace{-15pt}
+\vspace{-20pt}
 
 \begin{exercise}
 יהי
@@ -54,7 +54,8 @@ $T \in \End_\FF\prs{V}$
 עבורו
 $T^* = T$
 ועם ערכים עצמיים
-$\lambda_1 \geq \ldots \geq \lambda_n$.
+$\lambda_1 \geq \ldots \geq \lambda_n$
+כולל ריבויים.
 
 \begin{enumerate}
 \item (אי־שוויון פואנקרה)
@@ -89,7 +90,7 @@ $A \in \Mat_n\prs{\RR}$
 סימטרית ונגדיר
 \begin{align*}
 q \colon \RR^n &\to \RR \\
-\text{.} \hphantom{laa} v &\mapsto v^t A v
+\text{.} \hphantom{lalla} v &\mapsto v^t A v
 \end{align*}
 יהיו
 $\lambda_1 \geq \lambda_2 \geq \ldots \geq \lambda_n$
@@ -123,6 +124,109 @@ $n_-\prs{X}$
 \begin{align*}
 n_+\prs{P^T A P} &= n_+\prs{A} \\
 \text{.} n_-\prs{P^T A P} &= n_-\prs{A}
+\end{align*}
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+יהי
+$V$
+מרחב מכפלה פנימית ממימד
+$n \in \NN_+$
+ויהי
+$T \in \End_\FF\prs{V}$
+עם ערכים עצמיים
+$\lambda_1, \ldots, \lambda_m$
+כולל ריבויים,
+וערכים סינגולריים
+$\sigma_1 \geq \ldots \geq \sigma_n$.
+
+הוכיחו או הפריכו את הטענות הבאות.
+
+\begin{enumerate}
+\item
+לכל
+$v \in V$
+מתקיים
+\[\text{.} \sigma_n \norm{v} \leq \norm{T\prs{v}} \leq \sigma_1 \norm{v}\]
+
+\item
+אם
+$\FF = \RR$
+ו־%
+$T$
+לכסין,
+אז לכל
+$i \in \brs{n}$
+יש
+$k_i \in \brs{m}$
+עבורו
+$\sigma_i \in \set{\pm \lambda_{k_i}}$.
+
+\item
+אם
+$S \in \End_\FF\prs{V}$
+אופרטור נוסף, לאופרטורים
+$ST, TS$
+יש אותם ערכים סינגולריים.
+
+\item
+אם
+$T^* = T$
+אז
+$R_T\prs{v} \leq \sigma_1$
+לכל
+$v \in V \setminus \set{0}$,
+כאשר
+$R_T$
+היא מנת ריילי של
+$T$.
+
+\item
+אם
+$T$
+הפיך, הערכים הסינגולריים של
+$T^{-1}$
+הם
+$\sigma_1^{-1}, \ldots, \sigma_n^{-1}$.
+\end{enumerate}
+\end{exercise}
+
+\textbf{יש תרגיל נוסף בעמוד הבא.}
+
+\newpage
+
+\begin{exercise}
+תהי
+\begin{align*}
+\text{.} A = \pmat{2 & 1 \\ 1 & 2 \\ 1 & -1} \in \Mat_{3 \times 2}\prs{\RR}
+\end{align*}
+
+\begin{enumerate}
+\item מיצאו את הפירוק של
+$A$
+לערכים סינגולריים.
+
+\item 
+מיצאו מטריצה
+$B \in \Mat_{3 \times 2}\prs{\RR}$
+מדרגה
+$1$
+עבורה
+$\norm{A - B} = \sigma_2\prs{A}$
+הערך הסינגולרי השני (מהגדול לקטן) של
+$A$,
+כאשר
+$\norm{X} \coloneqq \sqrt{\tr\prs{X^t X}}$
+\emph{נורמת פרובניוס}.
+
+\item הוכיחו שלכל
+$C \in \Mat_{3 \times 2}\prs{\RR}$
+שדרגתה
+$1$
+מתקיים
+\begin{align*}
+\text{.} \norm{A-B} \leq \norm{A-C}
 \end{align*}
 \end{enumerate}
 \end{exercise}

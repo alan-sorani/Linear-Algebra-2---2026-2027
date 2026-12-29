@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.3.29)  22 DEC 2026 15:32
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.3.29)  29 DEC 2026 10:29
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2119,13 +2119,40 @@ U/Calibri(0)/m/n/10 הן עמודות $\OML/cmm/m/it/10 A[]$\TU/Calibri(0)/m/n/1
 sy/m/n/10 E \OT1/cmr/m/n/10 = []$ \TU/Calibri(0)/m/n/10 בסיס אורתונורמלי[]
  []
 
-[59] [60] [61] [62
+[59] [60] [61]
+Overfull \hbox (7.73477pt too wide) in paragraph at lines 7211--7218
+[]\TU/Calibri(0)/m/n/10 וקטורים $\OML/cmm/m/it/10 v; w$ \TU/Calibri(0)/m/n/10 כ
+אלו נקראים \TU/Calibri(0)/m/it/10 זוג שמידט \TU/Calibri(0)/m/n/10 על שם ארהרד ש
+מידט (אותו אחד ממשפט גרם־שמידט), שגילה את הערכים הסינגולריים[]
+ []
 
-] [63
+[62] [63] [64]
+Overfull \hbox (7.42047pt too wide) in paragraph at lines 7534--7537
+[][][]\TU/Calibri(0)/m/n/10 מה יקרה אם נחשב בעזרת האלגוריתם פירוק לערכים סינגול
+ריים עבור אופרטור נורמלי? באילו מקרים האלגוריתם[]
+ []
+
+
+Overfull \hbox (9.5422pt too wide) in paragraph at lines 7596--7602
+[][][]\TU/Calibri(0)/m/it/10 יהי $\OML/cmm/m/it/10 T \OMS/cmsy/m/n/10 2 [][] []
+$ \TU/Calibri(0)/m/it/10 אופרטור על מרחב מכפלה פנימית סוף־מימדי. יש איזומטריה[]
+
+ []
+
+
+Overfull \hbox (0.20015pt too wide) in paragraph at lines 7605--7613
+[][][]\TU/Calibri(0)/m/it/10 תהי $\OML/cmm/m/it/10 A \OMS/cmsy/m/n/10 2 [][] []
+$\TU/Calibri(0)/m/it/10 . יש מטריצה $\OML/cmm/m/it/10 U \OMS/cmsy/m/n/10 2 [][]
+ []$ \TU/Calibri(0)/m/it/10 אורתוגונלית (אוניטרית) ומטריצה[]
+ []
+
+[65] [66] [67] [68
+
+] [69
 
 ]
 
-LaTeX Warning: Empty bibliography on input line 7125.
+LaTeX Warning: Empty bibliography on input line 7746.
 
 \tf@thm=\write8
 \openout8 = `algebra_2_recitations.thm'.
@@ -2140,18 +2167,18 @@ L3 programming layer <2026-01-19>
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `algebra_2_recitations.out' has not changed.
-(rerunfilecheck)             Checksum: 3561564E9822F9FA1ED7BC2F6E7AC10F;6357.
+(rerunfilecheck)             Checksum: D8181E4B18CD07FDCA0E8B195444187E;6596.
 Package logreq Info: Writing requests to 'algebra_2_recitations.run.xml'.
 \openout1 = `algebra_2_recitations.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 44103 strings out of 402983
- 930529 string characters out of 5448068
- 1991420 words of memory out of 5000000
- 72119 multiletter control sequences out of 15000+600000
+ 44105 strings out of 402983
+ 930564 string characters out of 5448068
+ 1991728 words of memory out of 5000000
+ 72121 multiletter control sequences out of 15000+600000
  637452 words of font info for 121 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  117i,20n,121p,1233b,3798s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on algebra_2_recitations.pdf (65 pages).
+Output written on algebra_2_recitations.pdf (71 pages).

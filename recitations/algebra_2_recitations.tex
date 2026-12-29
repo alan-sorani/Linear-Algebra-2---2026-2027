@@ -7118,6 +7118,627 @@ $v \in V \setminus \set{0}$
 כנדרש.
 \end{solution}
 
+\section{פירוק לערכים סינגולריים}
+
+ראינו כי עבור אופרטור $T$ צמוד לעצמו מעל
+$\RR$,
+או נורמלי מעל
+$\CC$,
+קיים בסיס אורתונורמלי מלכסן. כלומר, בסיס אורתונורמלי
+$\prs{v_1, \ldots, v_n}$
+עבורו
+$T\prs{v_j} = \alpha_j v_j$
+לכל
+$j \in \brs{n}$
+ועבור
+$\alpha_j \in \FF$.
+עבור אופרטורים כלליים, זה לא נכון, אך קיימים שני בסיסים אורתונורמליים
+$\prs{v_1, \ldots, v_n}, \prs{w_1, \ldots, w_n}$
+וסקלרים
+$\alpha_j \in \FF$
+עבורם
+$T\prs{v_j} = \alpha_j w_j$.
+
+\begin{definition}
+יהיו
+$V,W$
+מרחבי מכפלה פנימית סוף־מימדיים ותהי
+$T \in \Hom_\FF\prs{V,W}$.
+יהיו
+$\lambda_1, \ldots, \lambda_n$
+הערכים העצמיים של
+$T^* T$.
+\emph{הערכים הסינגולריים}
+של
+$T$
+הם
+$\sigma_j = \sqrt{\lambda_j}$,
+ונבחר אותם בסדר לפיו
+\[ \text{.} \sigma_1 \geq \sigma_2 \geq \ldots \geq \sigma_n\]
+\end{definition}
+
+\begin{proposition}
+יהיו
+$V,W$
+מרחבי מכפלה פנימית סוף־מימדיים ותהי
+$T \in \Hom_\FF\prs{V,W}$.
+אז
+\begin{enumerate}
+\item $T$ חד־חד ערכית אם ורק אם $0$ אינו ערך סינגולרי שלה.
+\item מספר הערכים הסינגולריים החיוביים של
+$T$
+הוא
+$\dim \im\prs{T}$.
+\item $T$ על אם ורק אם מספר הערכים הסינגולריים החיוביים של
+$T$
+הוא
+$\dim\prs{W}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{theorem}[פירוק לערכים סינגולריים]
+יהיו
+$V,W$
+מרחבי מכפלה פנימית סוף־מימדיים ותהי
+$T \in \Hom_\FF\prs{V,W}$
+שהערכים הסינגולריים החיוביים שלה הם
+$s_1, \ldots, s_m$.
+אז קיימות קבוצות אורתונורמליות
+\begin{align*}
+\prs{v_1, \ldots, v_k} &\subseteq V \\
+\prs{w_1, \ldots, w_k} &\subseteq W
+\end{align*}
+עבורן
+\begin{align*}
+\text{.} \forall v \in V: T\prs{v} = \sum_{j \in \brs{k}} s_i \trs{v, v_i} w_i
+\end{align*}
+\end{theorem}
+
+\begin{exercisechap}
+יהיו
+$V,W$
+מרחבי מכפלה פנימית סוף־מימדיים ותהי
+$T \in \Hom_\FF\prs{V,W}$.
+הראו כי
+$s > 0$
+הוא ערך סינגולרי של
+$T$
+אם ורק אם קיימים
+$v \in V \setminus \set{0}, w \in W \setminus \set{0}$
+עבורם
+\begin{align*}
+\text{.} T\prs{v} = sw, \quad T^* w = sv
+\end{align*}
+וקטורים
+$v,w$
+כאלו נקראים
+\emph{זוג שמידט}
+על שם ארהרד שמידט (אותו אחד ממשפט גרם־שמידט), שגילה את הערכים הסינגולריים בשנת
+1907.
+\end{exercisechap}
+
+\begin{solution}
+נניח תחילה כי קיים זוג שמידט
+$v,w$
+עבור
+$s$.
+אז
+\begin{align*}
+\prs{T^* T}\prs{v} = T^*\prs{T\prs{v}} = T^*\prs{s w} = s T^*\prs{w} = s^2 v
+\end{align*}
+ולכן
+$s = \sqrt{s^2}$
+הוא ערך סינגולרי של
+$T$
+כשורש של ערך עצמי של
+$T^* T$.
+
+נניח מצד שני כי
+$s > 0$
+הוא ערך סינגולרי של
+$T$,
+ויהי
+$v \in V$
+עבורו
+$T^* T\prs{v} = s^2 v$.
+נגדיר
+$w = \frac{1}{s} T\prs{v}$
+ואז
+\begin{align*}
+T\prs{v} &= s w \\
+T^*\prs{w} = \frac{1}{s} T^* T\prs{v} = sv
+\end{align*}
+כנדרש.
+\end{solution}
+
+\begin{exercisechap}
+יהיו
+$V,W$
+מרחבי מכפלה פנימית סוף־מימדיים ותהי
+$T \in \Hom_\FF\prs{V,W}$
+עם ערכים סינגולריים
+$\sigma_1 \geq \ldots \geq \sigma_n$.
+הראו כי קיימים בסיסים
+\[\mcal{B} = \prs{v_1, \ldots, v_n}, \mcal{C} = \prs{w_1, \ldots, w_m}\]
+של
+$V,W$,
+עבורם
+\begin{align*}
+\text{.} T\prs{v_j} = \fcases{\sigma_j w_j & j \in \brs{\min\prs{n,m}} \\
+0 & m < j \leq n}
+\end{align*}
+\end{exercisechap}
+
+\begin{solution}
+לפי פירוק לערכים סינגורליים, קיימות קבוצות אורתונורמליות
+\begin{align*}
+\prs{v_1, \ldots, v_k} &\subseteq V \\
+\prs{w_1, \ldots, w_k} &\subseteq W
+\end{align*}
+עבורן
+\begin{align*}
+\text{,} \forall v \in V: T\prs{v} = \sum_{i \in \brs{k}} \sigma_i \trs{v, v_i} w_i
+\end{align*}
+כאשר
+$k = \dim \im\prs{T}$.
+
+נשלים את
+$\prs{w_1, \ldots, w_k}$
+לבסיס
+$\tilde{\mcal{C}}$
+ונבצע את תהליך גרם־שמידט כדי לקבל בסיס אורתונורמלי
+$\mcal{C} \coloneqq \prs{w_1, \ldots, w_m}$
+של
+$W$.
+נשלים באותו אופן את
+$\prs{v_1, \ldots, v_k}$
+לבסיס אורתונורמלי
+$\mcal{B} \coloneqq \prs{v_1, \ldots, v_n}$.
+לכל
+$j \in \brs{\min\prs{n,m}}$
+ולכל
+$i \in \brs{k}$
+מתקיים
+$\trs{v_j, v_i} = \delta_{i,j}$,
+ולכן נקבל
+\begin{align*}
+\text{.} T\prs{v_j} = \sigma_j w_j
+\end{align*}
+בנוסף, לכל
+$j > k$
+ולכל
+$i \in \brs{k}$
+מתקיים מאורתונורמליות
+$\trs{v_j, v_i} = 0$,
+ולכן
+\begin{align*}
+\text{.} T\prs{v_j} = \sum_{i \in \brs{k}} \sigma_i \trs{v_j, v_i} w_i = 0 = 0
+\end{align*}
+\end{solution}
+
+\begin{exercisechap}
+יהי
+$V$
+מרחב מכפלה פנימית סוף־מימדי, ויהי
+$T \in \End_{\mbb{F}}\prs{V}$.
+קיימים בסיסים אורתונורמליים
+$\mcal{B}, \mcal{C}$
+של
+$V$
+עבורם
+\[\text{.} \brs{T}^{\mcal{B}}_{\mcal{C}} = \diag\prs{s_1, \ldots, s_n}\]
+\end{exercisechap}
+
+\begin{solution}
+ניקח
+$\mcal{B}, \mcal{C}$
+מהתרגיל הקודם.
+
+אז העמודה ה־%
+$j$
+של
+$\brs{T}^{\mcal{B}}_{\mcal{C}}$
+היא
+\begin{align*}
+\brs{T\prs{u_j}}_{\mcal{C}} = \brs{\sigma_j w_j}_{\mcal{C}} = \sigma_j e_j
+\end{align*}
+עבור
+$j \leq m$,
+או
+$0 = \sigma_j$
+עבור
+$j > m$.
+לכן
+\[\text{,} \brs{T}^{\mcal{B}}_{\mcal{C}} = \diag\prs{\sigma_1, \ldots, \sigma_n}\]
+כנדרש.
+\end{solution}
+
+\begin{corollary}[פירוק לערכים סינגולריים של מטריצה] \label{corollary:matrix-svd}
+תהי
+$A \in \Mat_{n}\prs{\mbb{F}}$
+עבור
+$\mbb{F} \in \set{\mbb{R}, \mbb{C}}$.
+מהמשפט, קיימים בסיסים אורתונורמליים
+$B,C$
+עבורם
+$\Sigma \coloneqq \brs{T_A}^B_C$
+אלכסונית מלבנית.
+אז
+\[\text{.} A = \brs{T_A}_E = M^C_E \brs{T_A}^B_C M^E_B = \brs{T_A}_E = M^C_E \Sigma M^E_B\]
+המטריצות
+$U \coloneqq M^C_E, V \coloneqq M^B_E$
+הינן אורתוגונליות (אוניטריות) כיוון שעמודותיהן הן בסיסים אורתונורמליים.
+אז
+$M^E_B = V^{-1} = V^*$
+ונקבל כי
+$A = U \Sigma V^*$.
+\end{corollary}
+
+נתאר כעת איך למצוא בסיסים
+$\mcal{B},\mcal{C}$
+כנ"ל.
+נסמן
+$n \coloneqq \dim \prs{V}$.
+
+\begin{enumerate}
+\item
+כעת נמצא את הערכים העצמיים $\lambda_i$ של $T^* T$. נסמן
+$\sigma_i = \sqrt{\lambda_i}$
+ונסדר אותם מהגדול לקטן
+$\sigma_1 \geq \sigma_2 \geq \ldots \geq \sigma_n$.
+
+\item
+ניקח
+$\mcal{B} = \prs{v_1, \ldots, v_n}$
+בסיס אורתונורמלי של וקטורים עצמיים מתאימים של
+$T^* T$
+(שקיים לפי פירוק ספקטרלי).
+
+יהי
+$k \in \brs{n}$
+המקסימלי עבורו
+$\lambda_k > 0$.
+נגדיר
+$\mcal{C}' = \prs{\frac{1}{\sigma_1} T\prs{v_1}, \ldots, \frac{1}{\sigma_k} T\prs{v_k}}$.
+
+אז אכן מתקיים
+$T\prs{v_i} = \sigma_i u_i$
+וגם
+\begin{align*}
+\trs{\frac{1}{\sigma_i} T\prs{v_i}, \frac{1}{\sigma_j} T\prs{v_j}}
+&=
+\frac{1}{\sigma_i \sigma_j} \trs{T\prs{v_i}, T\prs{v_j}}
+\\&=
+\frac{1}{\sigma_i \sigma_j} \trs{T^* T\prs{v_i}, v_j}
+\\&=
+\frac{\lambda_i}{\sigma_i \sigma_j} \trs{v_i, v_j}
+\\&=
+\frac{\lambda_i}{\sigma_i \sigma_j} \delta_{i,j}
+\\&=
+\frac{\lambda_i}{\sigma_i^2} \delta_{i,j}
+\\ \text{.} \hphantom{\trs{\frac{1}{\sigma_i} T\prs{v_i}, \frac{1}{\sigma_j} T\prs{v_j}}} &=
+\delta_{i,j}
+\end{align*}
+
+\item
+נשלים את
+$C'$
+לבסיס אורתונורמלי
+$C$
+של
+$V$.
+
+לכל
+$i > k$
+מתקיים
+\[\text{.} \norm{T\prs{v_i}}^2 = \trs{Tv_i, Tv_i} = \trs{T^* T v_i, v_i} = 0\]
+לכן
+$T\prs{v_i} = 0$
+ולא משנה באיזו דרך נשלים לבסיס אורתונורמלי.
+\end{enumerate}
+
+\begin{remark}
+כדי למצוא את הפירוק
+$A = U \Sigma V^*$
+של מטריצה
+$A \in \Mat_{m,n}\prs{\mbb{F}}$,
+נמצא את הפירוק לערכים סינגולריים של
+$T_A \in \Hom_{\mbb{F}}\prs{\mbb{F}^n, \mbb{F}^m}$
+ונעבוד לפי התיאור במסקנה
+\ref{corollary:matrix-svd}.
+\end{remark}
+
+\begin{exercisechap}
+תהי
+\[\text{.} A = \pmat{1 & -1 \\ 0 & 1 \\ 1 & 0} \in \Mat_{3 \times 2}\prs{\mbb{C}}\]
+מיצאו את הפירוק של
+$A$
+לערכים סינגולריים.
+\end{exercisechap}
+
+\begin{solution}
+הערכים הסינגולריים הם הערכים העצמיים של
+$\sqrt{A^* A}$.
+מתקיים
+$A^* A = A^t A = \pmat{2 & -1 \\ -1 & 2}$.
+אם
+$\lambda, \mu$
+הערכים העצמיים, נקבל
+\begin{align*}
+\lambda + \mu = \tr\prs{A^* A} = 4 \\
+\text{,} \lambda \mu = \det\prs{A^* A} = 3
+\end{align*}
+לכן הערכים העצמיים הם
+$3,1$,
+ולכן הערכים הסינגולריים הם
+$\sqrt{3}, 1$.
+
+כעת, כדי למצוא את הבסיס
+$B$
+נחפש בסיס אורתונורמלי של וקטורים עצמיים של
+$A^* A$.
+נשים לב מיד כי
+$e_1 - e_2$
+וקטור עצמי של
+$3$
+וכי
+$e_1 + e_2$
+וקטור עצמי של
+$1$.
+ננרמל את הוקטורים, שהינם ניצבים בתור וקטורים עצמיים עם ערכים עצמיים שונים עבור אופרטור צמוד לעצמו (הרמיטי), ונקבל בסיס אורתונורמלי
+\[B = \pmat{\frac{e_1 - e_2}{\sqrt{2}}, \frac{e_1 + e_2}{\sqrt{2}}}\]
+של
+$\mbb{C}^2$.
+
+נגדיר
+\begin{align*}
+\tilde{C} &= \prs{\frac{1}{\sqrt{3}} A \prs{\frac{e_1 - e_2}{\sqrt{2}}}, A\prs{\frac{e_1 + e_2}{\sqrt{2}}}}
+\\&= \prs{\frac{1}{\sqrt{6}} \pmat{2\\-1\\1}, \frac{1}{\sqrt{2}} \pmat{0\\1\\1}}
+\end{align*}
+ונשלים קבוצה סדורה זאת לבסיס אורתונורמלי של
+$\mbb{C}^3$.
+
+נסמן
+$w = \pmat{a\\b\\c}$
+ונפתור את המשוואות
+\begin{align*}
+2a - b + c &= 0\\
+b + c &= 0
+\end{align*}
+כדי לקבל
+$w = \pmat{1\\1\\-1}$.
+כעת,
+$\norm{w}^2 = 3$
+לכן לאחר נרמול נקבל
+$w_3 = \frac{1}{\sqrt{3}} \pmat{1\\1\\-1}$.
+נגדיר
+\begin{align*}
+\text{.} C \ceq \tilde{C} * \prs{w_3}
+\end{align*}
+
+נקבל את הפירוק
+$A = U \Sigma V^*$
+עבור
+\begin{align*}
+U &= M^C_E = \pmat{\frac{2}{\sqrt{6}} & 0 & \frac{1}{\sqrt{3}} \\ -\frac{1}{\sqrt{6}} & \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{3}} \\ \frac{1}{\sqrt{6}} & \frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{3}}} \\
+\Sigma &= \pmat{\sqrt{3} & 0 \\ 0 & 1 \\ 0 & 0} \\
+\text{.} V &= M^B_E = \frac{1}{\sqrt{2}} \pmat{1 & 1 \\ -1 & 1}
+\end{align*}
+כלומר,
+\begin{align*}
+\text{.} A = \pmat{\frac{2}{\sqrt{6}} & 0 & \frac{1}{\sqrt{3}} \\ -\frac{1}{\sqrt{6}} & \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{3}} \\ \frac{1}{\sqrt{6}} & \frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{3}}} \pmat{\sqrt{3} & 0 \\ 0 & 1 \\ 0 & 0} \pmat{\frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}}}
+\end{align*}
+\end{solution}
+
+\begin{exercisechap}
+מה יקרה אם נחשב בעזרת האלגוריתם פירוק לערכים סינגולריים עבור אופרטור נורמלי?
+באילו מקרים האלגוריתם יתן
+$\mcal{B} = \mcal{C}$?
+\end{exercisechap}
+
+\begin{solution}
+ניקח בסיס
+$\mcal{B} = \prs{v_1, \ldots, v_n}$
+עבורו
+$\brs{T}_\mcal{B} = \diag\prs{\lambda_1, \ldots, \lambda_n}$,
+ואז
+\[\text{,} \brs{T^* T}_\mcal{B} = \diag\prs{\bar{\lambda}_1, \ldots, \bar{\lambda}_n} \diag\prs{\lambda_1, \ldots, \lambda_n} = \diag\prs{\abs{\lambda_1}^2, \ldots, \abs{\lambda_n}^2}\]
+\end{solution}
+וכן
+$\sqrt{\brs{T^* T}_\mcal{B}} = \diag\prs{\abs{\lambda_1}, \ldots, \abs{\lambda_n}}$.
+אז החישוב שלנו מראה
+\begin{align*}
+\text{.} \mcal{C} \coloneqq \prs{u_1, \ldots, u_n} = \prs{\frac{1}{\abs{\lambda_1}} T\prs{v_1}, \ldots, \frac{1}{\abs{\lambda_n}} T\prs{v_n}}
+\end{align*}
+כעת,
+$T\prs{v_i} = \lambda_i v_i$
+ונקבל כי
+$u_i = \frac{\lambda_i}{\abs{\lambda_i}} v_i$.
+אז
+$u_i = v_i$
+אם ורק אם
+$\lambda_i$
+ממשי אי־שלילי.
+
+לכן האלגוריתם יתן
+$\mcal{B} = \mcal{C}$
+אם ורק אם כל הערכים העצמיים של
+$T$
+הינם ממשיים אי־שליליים. כלומר, אם ורק אם
+$T$
+מוגדר אי־שלילית.
+
+\begin{exercisechap}
+הוכיחו או הפריכו: הערכים הסינגולריים של
+$T^2$
+הם ריבועי הערכים הסינגולריים של
+$T$.
+\end{exercisechap}
+
+\begin{solution}
+הטענה איננה נכונה, למשל עבור
+$A = \pmat{0 & 1 \\ 0 & 0}$.
+אכן, הערכים הסינגוליים של
+$A^2$
+הם
+$\prs{0,0}$
+כי
+$A^2 = 0$,
+אבל הערכים הסינגולריים של
+$A$
+הם
+$\prs{0,1}$
+כי
+$A^t A = \pmat{0 & 0 \\ 0 & 1}$.
+\end{solution}
+
+\begin{theorem}[פירוק פולארי לאופרטורים]
+יהי
+$T \in \End_{\mbb{F}}\prs{V}$
+אופרטור על מרחב מכפלה פנימית סוף־מימדי. יש איזומטריה
+$S \in \End_{\mbb{F}}\prs{V}$
+עבורה
+$T = S \sqrt{T^* T}$.
+\end{theorem}
+
+\begin{theorem}[פירוק פולארי למטריצות]
+תהי
+$A \in \Mat_n\prs{\mbb{F}}$.
+יש מטריצה
+$U \in \Mat_n\prs{\mbb{F}}$
+אורתוגונלית (אוניטרית) ומטריצה
+$R \in \Mat_n\prs{\mbb{F}}$
+מוגדרת אי־‏שלילית עבורן
+$A = UR$.
+\end{theorem}
+
+\subsubsection{מציאת פירוק פולארי}
+
+\begin{enumerate}
+\item
+כדי למצוא פירוק פולארי עבור מטריצות, ניעזר בפירוק הפולארי
+$A = U \Sigma V^*$.
+נשים לב כי
+$\Sigma$
+הינה מוגדרת חיובית, וכדי להיעזר בכך נכתוב
+\[\text{.} A = U V^* V \Sigma V^* = \prs{U V^*} \prs{V \Sigma V^*}\]
+אז
+$U V^*$
+אורתוגונלית (אוניטרית) כמכפלת מטריצות אורתוגונליות (אוניטריות), ו־%
+$V \Sigma V^*$
+מוגדרת חיובית כי היא דומה אוניטרית למטריצה אלכסונית חיובית.
+אם
+$A$
+הפיכה, גם
+$A^* A$
+הפיכה ולכן גם
+$\Sigma = \sqrt{A^* A}$.
+אז היא מוגדרת חיובית ולכן גם
+$V \Sigma V^*$
+מוגדרת חיובית.
+
+\item
+עבור אופרטור
+$T \in \End_{\mbb{F}}\prs{V}$,
+ניקח מייצגת לפי בסיס אורתונורמלי
+$\mcal{B}$
+ונכתוב
+$\brs{T}_\mcal{B} = \tilde{U} \tilde{R}$
+עבור
+$\tilde{U}$
+אורתוגונלי (אוניטרי) ועבור
+$\tilde{R}$
+מוגדר חיובית. נסמן ב־%
+$U \coloneqq \prs{\eta_{\mcal{B},\mcal{B}}}^{-1}\prs{\tilde{U}}$
+ו־%
+$R \coloneqq \prs{\eta_{\mcal{B},\mcal{B}}}^{-1}\prs{\tilde{R}}$
+את האופרטורים המיוצגים על ידי
+$\tilde{U}, \tilde{R}$
+לפי הבסיס
+$\mcal{B}$,
+כאשר
+$\eta_{\mcal{B}, \mcal{C}}\prs{T} = \brs{T}_{\mcal{B},\mcal{C}}$.
+
+אז
+$U$
+אורתוגונלי (אוניטרי) כי
+$\brs{U}_\mcal{B} = \tilde{U}$
+כזה ו־%
+$R$
+מוגדר אי־שלילית (או מוגדר חיובית, אם
+$T$
+הפיך) כי
+$\brs{R}_\mcal{B} = \tilde{R}$
+כזה.
+\end{enumerate}
+
+\begin{exercisechap}
+מיצאו את הפירוק הפולארי עבור האופרטור הבא.
+\begin{align*}
+T \colon \mbb{R}^3 &\to \mbb{R}^3 \\
+\pmat{x \\ y \\ z} &\mapsto \pmat{z \\ 2x \\ 3y}
+\end{align*}
+\end{exercisechap}
+
+\begin{solution}
+מתקיים
+\begin{align*}
+\brs{T}_\mcal{E} &= \pmat{0 & 0 & 1 \\ 2 & 0 & 0 \\ 0 & 3 & 0} \\
+\brs{T^*}_\mcal{E} &= \pmat{0 & 2 & 0 \\ 0 & 0 & 3 \\ 1 & 0 & 0} \\
+\brs{T^* T}_\mcal{E} &= \pmat{4 & 0 & 0 \\ 0 & 9 & 0 \\ 0 & 0 & 1}
+\end{align*}
+ולכן הערכים הסינגולריים של
+$T$
+הם
+$3,2,1$.
+
+יש לנו בסיס אורתונורמלי
+$B = \prs{e_2, e_1, e_3}$
+של וקטורים עצמיים.
+כדי לקבל את הבסיס השני, נפעיל את
+$T$
+על וקטורי
+$B$
+ונחלק בערכים הסינגולריים.
+נקבל בסיס אורתונורמלי
+\begin{align*}
+\text{.} \mcal{C} &= \pmat{\frac{1}{3} T\prs{e_2}, \frac{1}{2} T\prs{e_1}, T\prs{e_3}}
+= \prs{e_3, e_2, e_1}
+\end{align*}
+אז
+\begin{align*}
+\text{.} \brs{T}_\mcal{\mcal{E}} = W \Sigma V^*
+\end{align*}
+עבור
+\begin{align*}
+\Sigma &= \pmat{3&0&0\\0&2&0\\0&0&1} \\
+V &= M^\mcal{B}_\mcal{E} = \pmat{0&1&0\\1&0&0\\0&0&1}\\
+\text{.} W &= M^\mcal{C}_\mcal{E} = \pmat{0&0&1\\0&1&0\\1&0&0}
+\end{align*}
+
+נקבל כי
+\begin{align*}
+\brs{T}_\mcal{E} = \prs{WV^*} \prs{V \Sigma V^*}
+\end{align*}
+כאשר
+\begin{align*}
+W V^* &= \pmat{0&0&1\\1&0&0\\0&1&0} \\
+\text{.} V \Sigma V^* &= \pmat{2&0&0\\0&3&0\\0&0&1}
+\end{align*}
+אז, כאשר
+\begin{align*}
+\eta_{\mcal{B},\mcal{B}} \colon \hom_RR\prs{\RR^3} &\to \Mat_3\prs{\RR} \\
+S &\mapsto \brs{S}_\mcal{B}
+\end{align*}
+ועבור
+\begin{align*}
+U &\coloneqq \prs{\eta_{\mcal{E},\mcal{E}}}^{-1}\prs{W V^*} = T_{W V^*} \\
+R &\coloneqq \prs{\eta_{\mcal{E},\mcal{E}}}^{-1}\prs{V \Sigma V^*} = T_{V \Sigma V^*}
+\end{align*}
+נקבל כי
+$T = UR$.
+\end{solution}
+
 \part{צורת ז'ורדן}
 
 \part{אלגברה מולטילינארית}
