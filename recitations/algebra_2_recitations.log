@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.3.29)  29 DEC 2026 10:29
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.3.29)  29 DEC 2026 12:11
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2127,32 +2127,32 @@ Overfull \hbox (7.73477pt too wide) in paragraph at lines 7211--7218
  []
 
 [62] [63] [64]
-Overfull \hbox (7.42047pt too wide) in paragraph at lines 7534--7537
+Overfull \hbox (7.42047pt too wide) in paragraph at lines 7517--7520
 [][][]\TU/Calibri(0)/m/n/10 מה יקרה אם נחשב בעזרת האלגוריתם פירוק לערכים סינגול
 ריים עבור אופרטור נורמלי? באילו מקרים האלגוריתם[]
  []
 
 
-Overfull \hbox (9.5422pt too wide) in paragraph at lines 7596--7602
+Overfull \hbox (9.5422pt too wide) in paragraph at lines 7579--7585
 [][][]\TU/Calibri(0)/m/it/10 יהי $\OML/cmm/m/it/10 T \OMS/cmsy/m/n/10 2 [][] []
 $ \TU/Calibri(0)/m/it/10 אופרטור על מרחב מכפלה פנימית סוף־מימדי. יש איזומטריה[]
 
  []
 
 
-Overfull \hbox (0.20015pt too wide) in paragraph at lines 7605--7613
+Overfull \hbox (0.20015pt too wide) in paragraph at lines 7588--7596
 [][][]\TU/Calibri(0)/m/it/10 תהי $\OML/cmm/m/it/10 A \OMS/cmsy/m/n/10 2 [][] []
 $\TU/Calibri(0)/m/it/10 . יש מטריצה $\OML/cmm/m/it/10 U \OMS/cmsy/m/n/10 2 [][]
  []$ \TU/Calibri(0)/m/it/10 אורתוגונלית (אוניטרית) ומטריצה[]
  []
 
-[65] [66] [67] [68
+[65] [66] [67
 
-] [69
+] [68
 
 ]
 
-LaTeX Warning: Empty bibliography on input line 7746.
+LaTeX Warning: Empty bibliography on input line 7729.
 
 \tf@thm=\write8
 \openout8 = `algebra_2_recitations.thm'.
@@ -2181,4 +2181,4 @@ Here is how much of TeX's memory you used:
  1348 hyphenation exceptions out of 8191
  117i,20n,121p,1233b,3798s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on algebra_2_recitations.pdf (71 pages).
+Output written on algebra_2_recitations.pdf (70 pages).

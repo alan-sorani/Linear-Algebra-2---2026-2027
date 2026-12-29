@@ -7267,6 +7267,13 @@ $V,W$,
 \text{.} T\prs{v_j} = \fcases{\sigma_j w_j & j \in \brs{\min\prs{n,m}} \\
 0 & m < j \leq n}
 \end{align*}
+
+הראו שעבור בסיסים כאלו
+$\brs{T}_{\mcal{B}, \mcal{C}}$
+היא מטריצה שמקדמיה הם אפסים, פרט לאלכסון בו
+$\prs{\brs{T}_{\mcal{B}}}_{i,i} = \sigma_i$.
+מטריצה כזאת נקראת
+\emph{אלכסונית מלבנית}.
 \end{exercisechap}
 
 \begin{solution}
@@ -7314,63 +7321,39 @@ $\trs{v_j, v_i} = 0$,
 \begin{align*}
 \text{.} T\prs{v_j} = \sum_{i \in \brs{k}} \sigma_i \trs{v_j, v_i} w_i = 0 = 0
 \end{align*}
-\end{solution}
 
-\begin{exercisechap}
-יהי
-$V$
-מרחב מכפלה פנימית סוף־מימדי, ויהי
-$T \in \End_{\mbb{F}}\prs{V}$.
-קיימים בסיסים אורתונורמליים
-$\mcal{B}, \mcal{C}$
-של
-$V$
-עבורם
-\[\text{.} \brs{T}^{\mcal{B}}_{\mcal{C}} = \diag\prs{s_1, \ldots, s_n}\]
-\end{exercisechap}
-
-\begin{solution}
-ניקח
-$\mcal{B}, \mcal{C}$
-מהתרגיל הקודם.
-
-אז העמודה ה־%
+לפי הגדרת מטריצה מייצגת נקבל כי העמודה ה־%
 $j$
 של
-$\brs{T}^{\mcal{B}}_{\mcal{C}}$
+$\brs{T}_{\mcal{B}, \mcal{C}}$
 היא
-\begin{align*}
-\brs{T\prs{u_j}}_{\mcal{C}} = \brs{\sigma_j w_j}_{\mcal{C}} = \sigma_j e_j
-\end{align*}
+$\brs{T\prs{v_j}}_{\mcal{C}} = \sigma_j e_j$
 עבור
 $j \leq m$,
-או
-$0 = \sigma_j$
-עבור
-$j > m$.
-לכן
-\[\text{,} \brs{T}^{\mcal{B}}_{\mcal{C}} = \diag\prs{\sigma_1, \ldots, \sigma_n}\]
-כנדרש.
+וכי היא אפס עבור
+$j > m$,
+ולכן
+$\brs{T}_{\mcal{B}, \mcal{C}}$
+מהצורה הנדרשת.
 \end{solution}
 
 \begin{corollary}[פירוק לערכים סינגולריים של מטריצה] \label{corollary:matrix-svd}
 תהי
-$A \in \Mat_{n}\prs{\mbb{F}}$
+$A \in \Mat_{n \times m}\prs{\mbb{F}}$
 עבור
 $\mbb{F} \in \set{\mbb{R}, \mbb{C}}$.
-מהמשפט, קיימים בסיסים אורתונורמליים
-$B,C$
+מהתרגיל, קיימים בסיסים אורתונורמליים
+$\mcal{B},\mcal{C}$
 עבורם
-$\Sigma \coloneqq \brs{T_A}^B_C$
+$\Sigma \coloneqq \brs{T_A}_{\mcal{B},\mcal{C}}$
 אלכסונית מלבנית.
 אז
-\[\text{.} A = \brs{T_A}_E = M^C_E \brs{T_A}^B_C M^E_B = \brs{T_A}_E = M^C_E \Sigma M^E_B\]
+\[\text{.} A = \brs{T_A}_{\mcal{E}, \mcal{E}} = M_{\mcal{C},\mcal{E}} \brs{T_A}_{\mcal{B},\mcal{C}} M_{\mcal{E},\mcal{B}} = \brs{T_A}_\mcal{E} = M_{\mcal{C}, \mcal{E}} \Sigma M_{\mcal{E},\mcal{B}}\]
 המטריצות
-$U \coloneqq M^C_E, V \coloneqq M^B_E$
-הינן אורתוגונליות (אוניטריות) כיוון שעמודותיהן הן בסיסים אורתונורמליים.
-אז
-$M^E_B = V^{-1} = V^*$
-ונקבל כי
+$U \coloneqq M_{\mcal{C},\mcal{E}}, V \coloneqq M_{\mcal{B},\mcal{E}}$
+הינן ריבועיות ובעלות עמודות המהוות בסיסים אורתונורמליים, ולכן אורתוגונליות. לכן
+$V^* = V^{-1} = M_{\mcal{E}, \mcal{B}}$
+ולכן מתקיים
 $A = U \Sigma V^*$.
 \end{corollary}
 
